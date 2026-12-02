@@ -78,3 +78,5 @@ Data (Buffer, 2M posts) shows diminishing returns past about 1 a day, and daily 
 - Instagram business profiles can already have a Book button (Square, Vagaro, GlossGenius and others). Never claim "you can't book from Instagram" or "every booking starts in DMs". The honest edge is one page with every price, the best work and policies, plus a Book button on every screen.
 - Google can index Instagram profiles. Don't claim Instagram is invisible on Google.
 - The CTA should echo a word from the hook so the loop lands.
+- Never promise an outcome the site can't guarantee ("stop losing money", "no more no-shows"). A page sets expectations; deposits are collected by the booking app.
+- Don't label a scene "math" unless the math is shown.

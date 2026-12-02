@@ -3,16 +3,16 @@
  "theme": "violet",
  "seed": 37,
  "pillar": "offer",
- "hook_formula": "Versus",
+ "hook_formula": "Number list",
  "slot": "20:43",
  "scenes": [
   {
    "type": "hook",
    "dur": 2.6,
-   "kicker": "Real talk",
+   "kicker": "For suite stylists",
    "lines": [
-    "3 things your Instagram",
-    "can't put on one page."
+    "3 things your clients",
+    "should see before they book."
    ],
    "accent": [
     "3"
@@ -22,19 +22,19 @@
    "type": "versus",
    "dur": 4.4,
    "a": {
-    "title": "Instagram alone",
+    "title": "Spread across your Instagram",
     "items": [
      "Prices buried in old posts",
-     "Your best work scattered across the grid",
-     "Prices answered one DM at a time"
+     "Policies lost in a highlight",
+     "Same price DM, over and over"
     ]
    },
    "b": {
-    "title": "Your own site",
+    "title": "On one page",
     "items": [
-     "Every price on one page",
-     "Your best work in one gallery",
-     "Book button on every screen"
+     "Every price",
+     "Your policies on the same page",
+     "A Book button next to all of it"
     ]
    }
   },
@@ -42,10 +42,10 @@
    "type": "phone",
    "dur": 3.8,
    "screens": [
-    "gallery",
-    "prices"
+    "prices",
+    "steps"
    ],
-   "caption": "Your work, your prices, your Book button."
+   "caption": "Your prices, policies and Book button. One page."
   },
   {
    "type": "number",
@@ -63,12 +63,12 @@
     "Tap the link",
     "in bio"
    ],
-   "sub": "All 3, on your own site. See a free preview first.",
+   "sub": "All 3 on one page. See the packages.",
    "button": "See packages"
   }
  ],
  "post": {
-  "caption": "3 things your Instagram can't put on one page.\n\nShow every price on one page. Put your best work in one place. Put a Book button on every screen.\n\nWe build one-page sites for suite stylists in Texas. Founding price is $300 for the first 3 stylists, then $450. Plus tax.\n\nTap the link in bio to see the packages and ask for a free preview.\n\n#suitestylist #salonsuite #texashairstylist #austinhairstylist #hairstylistbusiness"
+  "caption": "3 things your clients should see before they book: your prices, your policies and a Book button.\n\nPut all 3 on one page. Every price, your policies and a Book button on every screen.\n\nWe build one-page sites for suite stylists in Texas. Founding price is $300 for the first 3 stylists, then $450. Optional care plan is $30/month. Plus tax.\n\nTap the link in bio to see the packages.\n\n#suitestylist #salonsuite #texashairstylist #austinhairstylist #hairstylistbusiness"
  },
  "example_dollars": [
   220,
@@ -76,6 +76,7 @@
   85,
   55,
   65,
-  45
+  45,
+  40
  ]
 }

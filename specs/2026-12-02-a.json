@@ -23,8 +23,8 @@
    "type": "dms",
    "dur": 3.6,
    "title": "Message requests",
-   "count_start": 9,
-   "count_step": 4,
+   "count_start": 3,
+   "count_step": 1,
    "messages": [
     [
      "@kayla.m",
@@ -32,11 +32,11 @@
     ],
     [
      "@jess_rdz",
-     "price for partial highlights?"
+     "price for a partial balayage?"
     ],
     [
      "@brit.n",
-     "how much is a gloss"
+     "how much is a toner and gloss"
     ],
     [
      "@mari.c",
@@ -66,15 +66,15 @@
    "type": "cta",
    "dur": 3.2,
    "big": [
-    "Want a page",
-    "like this?"
+    "Stop answering",
+    "price DMs."
    ],
-   "sub": "DM PREVIEW and we'll mock up yours for free.",
+   "sub": "DM PREVIEW and we'll mock up a page that answers for you, free.",
    "button": "DM PREVIEW"
   }
  ],
  "post": {
-  "caption": "Stop answering \"how much for a balayage?\" in your DMs.\n\nOne page with your prices, your work and a Book button does it for you. Clients see the number before they message, so the DMs you do get are ready to book.\n\nDM PREVIEW and we'll mock up your page for free.\n\n#suitestylist #hairstylistbusiness #texashairstylist #salonsuite #houstonhairstylist"
+  "caption": "Stop answering \"how much for a balayage?\" in your DMs.\n\nOne page with your prices, your work and a Book button answers that question before anyone has to ask. Clients can see the price before they message you.\n\nDM PREVIEW and we'll mock up your page for free.\n\n#suitestylist #hairstylistbusiness #texashairstylist #salonsuite #houstonhairstylist"
  },
  "example_dollars": [
   170,

@@ -307,9 +307,7 @@ def s_phone(im, t, dur, sc, theme, ev):
     if idx > 0 and local < tr:
         prev = screen(screens[idx - 1]).resize((sw, sh), Image.LANCZOS)
         k = ease_io(local / tr)
-        off = int(k * sh)
-        scr.paste(prev, (0, -off))
-        scr.paste(cur, (0, sh - off))
+        scr = Image.blend(prev, cur, k)  # clean crossfade: no clipped sticky bars
     else:
         scr.paste(cur, (0, 0))
     phone = fr.copy()
@@ -485,7 +483,7 @@ def s_cta(im, t, dur, sc, theme, ev):
         pulse = 1 + 0.035 * math.sin(t * 7) * (t > 0.9)
         k3 = ease_out((t - 0.8) / 0.3)
         if k3 > 0:
-            cx0 = SAFE[0] + bw / 2
+            cx0 = SAFE[0] + bw / 2 * 1.04  # room for the pulse inside the safe zone
             hw, hh = bw / 2 * pulse, 56 * pulse
             col = th["acc"] if theme != "light" else VIOLET
             d.rounded_rectangle((cx0 - hw, y + 56 - hh, cx0 + hw, y + 56 + hh), 56, fill=rgb(col, int(255 * k3)))

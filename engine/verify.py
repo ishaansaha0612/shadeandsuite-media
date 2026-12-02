@@ -77,6 +77,10 @@ def main(spec_path, out_dir):
     mp4 = os.path.join(out_dir, rid + ".mp4")
     fails, warns, info = [], [], {}
 
+    if not os.path.exists(mp4):
+        print(json.dumps({"id": rid, "verdict": "FAIL", "fails": ["video not rendered"]})); sys.exit(1)
+    if os.path.getmtime(spec_path) > os.path.getmtime(mp4) + 1:
+        fails.append("spec was edited after the video was rendered: re-render first")
     p = probe(mp4)
     v = next((s for s in p["streams"] if s["codec_type"] == "video"), None)
     a = next((s for s in p["streams"] if s["codec_type"] == "audio"), None)
