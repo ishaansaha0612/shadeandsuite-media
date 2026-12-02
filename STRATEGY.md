@@ -80,3 +80,10 @@ Data (Buffer, 2M posts) shows diminishing returns past about 1 a day, and daily 
 - The CTA should echo a word from the hook so the loop lands.
 - Never promise an outcome the site can't guarantee ("stop losing money", "no more no-shows"). A page sets expectations; deposits are collected by the booking app.
 - Don't label a scene "math" unless the math is shown.
+
+## Funnel audit upgrades (2026-12-02)
+- Hooks name a moment she lived today (a DM, a no-show, a price question at 11pm), not "why you need a website".
+- Vary the look: rotate the palette and the first scene type day to day so no two reels in a row share an opening frame.
+- At least one reel a day shows hair or a salon moment on screen (illustrated chair, foils, a finished look), not only phone screens.
+- CTA: "Comment PREVIEW and I'll make yours free" or "Link in bio". Never both. Ishaan answers comments by hand.
+- Captions end with the risk reversal: "You see it before you pay anything."
