@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-02-a",
+ "theme": "light",
+ "seed": 11,
+ "pillar": "pain",
+ "hook_formula": "Stop doing X",
+ "slot": "12:07",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "kicker": "Suite stylists",
+   "lines": [
+    "Stop answering",
+    "\"how much for",
+    "a balayage?\""
+   ],
+   "accent": [
+    "balayage?\""
+   ]
+  },
+  {
+   "type": "dms",
+   "dur": 3.6,
+   "title": "Message requests",
+   "count_start": 9,
+   "count_step": 4,
+   "messages": [
+    [
+     "@kayla.m",
+     "hiii how much for a balayage?"
+    ],
+    [
+     "@jess_rdz",
+     "price for partial highlights?"
+    ],
+    [
+     "@brit.n",
+     "how much is a gloss"
+    ],
+    [
+     "@mari.c",
+     "do u have a price list?"
+    ]
+   ],
+   "caption": "After a full day behind the chair."
+  },
+  {
+   "type": "phone",
+   "dur": 4.2,
+   "screens": [
+    "gallery",
+    "prices"
+   ],
+   "caption": "Put every price on one page."
+  },
+  {
+   "type": "statement",
+   "dur": 3.0,
+   "text": "Now your link answers before they ask.",
+   "accent": [
+    "answers"
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "big": [
+    "Want a page",
+    "like this?"
+   ],
+   "sub": "DM PREVIEW and we'll mock up yours for free.",
+   "button": "DM PREVIEW"
+  }
+ ],
+ "post": {
+  "caption": "Stop answering \"how much for a balayage?\" in your DMs.\n\nOne page with your prices, your work and a Book button does it for you. Clients see the number before they message, so the DMs you do get are ready to book.\n\nDM PREVIEW and we'll mock up your page for free.\n\n#suitestylist #hairstylistbusiness #texashairstylist #salonsuite #houstonhairstylist"
+ },
+ "example_dollars": [
+  170,
+  220,
+  85,
+  55,
+  65,
+  45
+ ]
+}
