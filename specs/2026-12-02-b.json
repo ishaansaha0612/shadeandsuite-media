@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-02-b",
+ "theme": "dark",
+ "seed": 23,
+ "pillar": "demo",
+ "hook_formula": "Cost confession",
+ "slot": "18:13",
+ "example_dollars": [
+  170,
+  40
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "kicker": "Example",
+   "lines": [
+    "You lose $170",
+    "every no-show."
+   ],
+   "accent": [
+    "$170"
+   ],
+   "sub": "Example: a $170 partial balayage."
+  },
+  {
+   "type": "number",
+   "dur": 3.2,
+   "above": "Salon owners in Fresha's survey",
+   "value": 44,
+   "suffix": "%",
+   "label": "say repeat no-shows wear on their mental health."
+  },
+  {
+   "type": "phone",
+   "dur": 4.2,
+   "screens": [
+    "steps"
+   ],
+   "tap": [
+    0.38,
+    0.95,
+    3.0
+   ],
+   "caption": "Deposit and cancel policy, shown before they book."
+  },
+  {
+   "type": "checklist",
+   "dur": 3.6,
+   "title": "Your booking page should say",
+   "items": [
+    "The deposit amount",
+    "Your cancel window",
+    "What happens if they're late"
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "big": [
+    "Set your no-show rules",
+    "before they book"
+   ],
+   "sub": "Deposit and cancel policy up front. Packages at the link in bio.",
+   "button": "Tap the link in bio"
+  }
+ ],
+ "post": {
+  "caption": "Say a partial balayage client no-shows. That's $170 gone.\n\nIn Fresha's survey, 44% of salon owners said repeat no-shows wear on their mental health. A booking page that shows your deposit and cancel policy up front sets the rules before anyone books. A kept deposit won't cover the whole $170, but clients know the deal up front.\n\nTap the link in bio to see the packages.\n\n#suitestylist #salonsuite #hairstylistbusiness #dallashairstylist #noshows"
+ }
+}
