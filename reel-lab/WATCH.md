@@ -74,33 +74,38 @@ Video links expire within hours, so download right after step 2.
    - **CTA and funnel:** wording, second it appears, comment keyword vs link in bio vs DM,
      and how the caption supports it.
    - **Why it worked** (or didn't), and **lessons** a faceless stylist-website reel could use.
-6. Append one row to **Reel Library** (columns are already in row 1).
+6. Append one row to **Reel Library** (columns are already in row 1), then immediately do
+   step 4 for this reel before moving to the next one.
 7. Delete the video. Keep contact sheets in `work\` for 14 days, then delete them.
 
-## 4. Update the Golden Recipe
-Do this on Sundays, or whenever 15+ new rows have arrived since the last update:
-- Read all of Reel Library. Also read the **Reels** tab (Shade & Suite's own posted reels and
-  their results, when filled in). Our own results count more than anyone else's: that is
-  the trial-and-error loop.
-- Rewrite the Golden Recipe tab (keep the header row). One row per rule with
-  `updated, section, rule, evidence_count, confidence (low/med/high), notes, platform`.
-  Sections: Hook, First 3 seconds, Structure & pacing, On-screen text, Voiceover, Audio,
-  CTA & funnel, Length, Caption, plus 2–3 **Experiment** rows (things to try next, with how
-  we'll know if they worked). Drop rules the evidence no longer supports.
-- Keep every row whose notes start with "Goals review:" (experiments the Monday goals review
-  added because a marketing goal was missed) until the Reels tab shows it was tested at least
-  3 times; then replace it with a rule (kept or dropped) based on how those reels did.
+## 4. Update the Golden Recipe after EVERY reel (live, not weekly)
+Ishaan wants research to act instantly: the reels agent reads the recipe before each reel it
+makes, so a lesson written now can be in a reel within hours.
+
+Right after you append each reel's Reel Library row (step 3.6), update the Golden Recipe tab
+(columns: updated, section, rule, evidence_count, confidence, notes, platform):
+- If the reel supports an existing rule: +1 evidence_count, add the reel to notes, refresh
+  `updated`, and raise confidence (low 1-2, med 3-5, high 6+ with no strong counter-example).
+- If it contradicts a rule: note it; two contradictions with no new support → lower confidence
+  or delete the rule.
+- If it shows something new and useful for a faceless stylist-website reel: add a new rule
+  (low confidence) AND, if fewer than 3 Experiment rows are untested, add an Experiment row
+  ("EXP-n <concrete reel idea>", notes "Status: untested") so it gets tried in the next reel.
+- Tag `platform` IG / FB / both by where the evidence came from.
+- Keep rules short and concrete enough for the reels agent to apply directly.
+
+Also read the Reels tab's result columns (Q:U, filled by the reels agent from our own posts).
+Our own results outrank anyone else's: if one of our reels beat the median of our recent
+reels, strengthen the rules it used; if it lost, weaken them.
+
+Sunday (or when the tab passes 40 rows): a short cleanup only: merge duplicates, drop rules
+with no support in 14 days. Never delete Experiment rows marked "Status: untested" or notes
+starting "Goals review:".
 - Ishaan's marketing goals (Settings goal_*): weekly views up 20%+, engagement rate 4%+,
-  followers up every week, and every new-customer interest signal trending up. Weigh
-  evidence toward what moves those numbers, above all visits to the website.
-- Fill the `platform` column (G) on every rule: `both`, `IG` or `FB`. Mark a rule IG-only or
-  FB-only only when the evidence differs by platform (e.g. FB winners run longer or use
-  captions for sound-off, IG winners lean on trends and sends).
-- Shade & Suite posts the SAME reel on Instagram and Facebook, which is a clean natural
-  experiment. If a Buffer connector is available here, pull each of our reels' views,
-  likes, comments and shares on both channels (Reels tab: Instagram post id in
-  buffer_post_id, Facebook id after "FB" in notes) and write a short "IG vs FB" note in the
-  Golden Recipe whenever one platform clearly beats the other for a hook type or topic.
+  followers up every week, every new-customer interest signal trending up. Weigh evidence
+  toward what moves those numbers, above all visits to the website.
+- Shade & Suite posts the SAME reel on Instagram and Facebook; when our results differ by
+  platform, record an IG-only or FB-only rule.
 
 ## 5. Log
 Append a row to **Runs**: date, `reel-watcher`, reels studied, Apify reels billed,
