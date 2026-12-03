@@ -8,7 +8,7 @@ comment keyword (Ishaan replies by hand) or the link in bio.
 
 ## Rules
 - $0: Apify free credit only. Never turn on Apify's paid add-ons (video download,
-  transcript, shares count). Max **12 reels a night** and **360 a month** (this runs on Ishaan's Claude plan; keep it light); stop early if
+  transcript, shares count). Max `reel_watcher_per_night` reels a night (never over 12) and **360 a month** (this runs on Ishaan's Claude plan; keep it light); stop early if
   Apify reports low or no credit.
 - No Instagram login or cookies, no likes/follows/comments/DMs, never publish anything.
 - Delete each video after it is analyzed.
@@ -16,12 +16,17 @@ comment keyword (Ishaan replies by hand) or the link in bio.
   never let it exceed 2 GB. The VM's disk sits on a nearly full Mac.
 
 ## 1. Budget check
-Read the Runs tab. Sum this month's `reel-watcher` rows. If 360 reels are already used,
-log a row saying so and stop.
+- Read Settings in "Salon Sites CRM": `reel_watcher_per_night` is tonight's number (set by the
+  Usage Manager to fit the Claude plan and Apify credit left). If it is 0 or blank, or
+  `usage_mode` is pause, log a Runs row (`reel-watcher`, ok, "skipped: usage mode") and stop.
+  Never study more than that number, and never more than 12.
+- Read the Runs tab. Sum this month's `reel-watcher` rows. If 360 reels are already used,
+  log a row saying so and stop.
 
 ## 2. Find reels (Apify actor `memo23/instagram-reels-search-scraper`)
 Check the actor's input schema first, then run it with no paid add-ons, English only,
-posted in the last 30 days, sorted by most viewed. Split tonight's 12 like this:
+posted in the last 30 days, sorted by most viewed. Split tonight's number N about two-thirds
+lane A and one-third lane B (for 12: 8 and 4; for 6: 4 and 2):
 - **Lane A, 8 reels: same business model.** Someone selling an online service or digital
   product through a reel, with a link-in-bio, comment-keyword or DM funnel. Rotate 2
   queries a night from this list and add new ones you discover:
