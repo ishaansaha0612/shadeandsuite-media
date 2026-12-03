@@ -4,7 +4,7 @@ The daily reels agent reads this before writing anything. It sums up the researc
 
 ## Who is watching
 
-Texas suite and booth-rent hair stylists, mostly women aged 25 to 45. They watch on a phone between clients or late at night, usually with the sound off. They already market themselves on Instagram, so they spot lazy content fast.
+Suite and booth-rent hair stylists anywhere in the United States, mostly women aged 25 to 45. They watch on a phone between clients or late at night, usually with the sound off. They already market themselves on Instagram, so they spot lazy content fast.
 
 What they feel:
 
@@ -51,7 +51,7 @@ Saves also count. Original content wins, so no reposted or trend-audio filler.
     - First line under 125 characters with the hook idea.
     - Then 2 to 4 short lines.
     - Then the single ask.
-    - At most 5 hashtags, below the fold (e.g. #suitestylist #hairstylistbusiness #texashairstylist #salonsuite #houstonhairstylist; rotate the city).
+    - At most 5 hashtags, below the fold (e.g. #suitestylist #hairstylistbusiness #salonsuite #boothrenter #<city>hairstylist; rotate the city across big US markets, e.g. houston, atlanta, la, chicago, phoenix).
 
 ## Daily mix (3 reels)
 

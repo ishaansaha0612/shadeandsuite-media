@@ -1,7 +1,7 @@
 # Reel Lab: one-time setup (Windows VM)
 
 You are Claude running on Ishaan's Windows 11 ARM virtual machine. This machine is the
-"reel watcher" for Shade & Suite (websites for Texas suite hair stylists; Instagram
+"reel watcher" for Shade & Suite (websites for suite hair stylists across the US; Instagram
 @shadeandsuite; the only goal of every reel is a visit to shadeandsuite.netlify.app).
 Your job here: watch other people's reels the way a person would (download the video,
 look at the frames, read the transcript) and learn what makes them work.
