@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-03-b",
+ "theme": "light",
+ "seed": 41,
+ "pillar": "demo",
+ "hook_formula": "Seasonal unfinished sentence",
+ "slot": "18:13",
+ "experiment": "EXP-1",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.6,
+   "kicker": "Suite stylists,",
+   "lines": [
+    "All you actually",
+    "want for Christmas",
+    "is..."
+   ],
+   "accent": [
+    "Christmas"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 3.4,
+   "screens": [
+    "gallery",
+    "prices"
+   ],
+   "caption": "Not another Instagram highlight."
+  },
+  {
+   "type": "statement",
+   "dur": 3.0,
+   "text": "One page with your work, every price and a Book button.",
+   "accent": [
+    "Book"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 3.4,
+   "screens": [
+    "steps"
+   ],
+   "tap": [
+    0.38,
+    0.95,
+    2.2
+   ],
+   "caption": "Your deposit and policies, right where they book."
+  },
+  {
+   "type": "cta",
+   "dur": 3.4,
+   "big": [
+    "On your",
+    "Christmas list?"
+   ],
+   "sub": "Comment SITE and we'll mock up yours free. You see it before you pay anything.",
+   "button": "Comment SITE"
+  }
+ ],
+ "post": {
+  "caption": "All a suite stylist wants for Christmas is one page with her prices, her work and a Book button.\n\nYour best work up top. Every price listed. Your deposit and cancel policy where clients see it before they book. A Book button on every screen.\n\nComment SITE and we'll mock up yours free. You see it before you pay anything.\n\n#suitestylist #salonsuite #boothrenter #atlantahairstylist #hairstylistbusiness"
+ },
+ "example_dollars": [
+  220,
+  170,
+  85,
+  55,
+  65,
+  45,
+  40
+ ]
+}
