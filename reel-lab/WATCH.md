@@ -87,6 +87,12 @@ Do this on Sundays, or whenever 15+ new rows have arrived since the last update:
   Sections: Hook, First 3 seconds, Structure & pacing, On-screen text, Voiceover, Audio,
   CTA & funnel, Length, Caption, plus 2–3 **Experiment** rows (things to try next, with how
   we'll know if they worked). Drop rules the evidence no longer supports.
+- Keep every row whose notes start with "Goals review:" (experiments the Monday goals review
+  added because a marketing goal was missed) until the Reels tab shows it was tested at least
+  3 times; then replace it with a rule (kept or dropped) based on how those reels did.
+- Ishaan's marketing goals (Settings goal_*): weekly views up 20%+, engagement rate 4%+,
+  followers up every week, and every new-customer interest signal trending up. Weigh
+  evidence toward what moves those numbers, above all visits to the website.
 - Fill the `platform` column (G) on every rule: `both`, `IG` or `FB`. Mark a rule IG-only or
   FB-only only when the evidence differs by platform (e.g. FB winners run longer or use
   captions for sound-off, IG winners lean on trends and sends).
