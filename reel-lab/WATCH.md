@@ -23,23 +23,36 @@ comment keyword (Ishaan replies by hand) or the link in bio.
 - Read the Runs tab. Sum this month's `reel-watcher` rows. If 360 reels are already used,
   log a row saying so and stop.
 
-## 2. Find reels (Apify actor `memo23/instagram-reels-search-scraper`)
-Check the actor's input schema first, then run it with no paid add-ons, English only,
-posted in the last 30 days, sorted by most viewed. Split tonight's number N about two-thirds
-lane A and one-third lane B (for 12: 8 and 4; for 6: 4 and 2):
-- **Lane A, 8 reels: same business model.** Someone selling an online service or digital
-  product through a reel, with a link-in-bio, comment-keyword or DM funnel. Rotate 2
-  queries a night from this list and add new ones you discover:
+## 2. Find reels (Instagram AND Facebook)
+Instagram and Facebook are both Meta, but they rank reels differently and reach different
+audiences, so a reel that wins on one doesn't always win on the other. Study both.
+Split tonight's number N roughly: half Instagram lane A, a sixth Instagram lane B, a third
+Facebook (for 12: 6 / 2 / 4; for 6: 3 / 1 / 2). Use no paid add-ons, English only, posted in
+the last 30 days, most viewed first.
+
+**Instagram** (Apify actor `memo23/instagram-reels-search-scraper`, $0.0015 per reel; check its
+input schema first):
+- **Lane A: same business model.** Someone selling an online service or digital product
+  through a reel, with a link-in-bio, comment-keyword or DM funnel. Rotate 2 queries a night
+  from this list and add new ones you discover:
   website for hair stylist, salon marketing tips, booking site for stylists, web designer
   for small business, comment LINK for, link in bio website, suite stylist business,
   how stylists get more clients, Instagram for hairstylists, digital product link in bio,
   faceless marketing reel, small business website mistakes.
   Minimum 20,000 views.
-- **Lane B, 4 reels: faceless outperformers in any niche.** Text-on-screen, voiceover,
-  screen recording or b-roll reels with 100,000+ views. These teach hooks and pacing.
-Skip any reel URL already in Reel Library. If the search output lacks follower counts, leave
-`followers` blank rather than spending extra Apify calls. Compute `views_per_follower` when known. Bucket each reel:
-`outperformer` (100K+ views, or 5x+ the creator's follower count) or `baseline`.
+- **Lane B: faceless outperformers in any niche.** Text-on-screen, voiceover, screen
+  recording or b-roll reels with 100,000+ views. These teach hooks and pacing.
+
+**Facebook** (Apify actor `apify/facebook-video-search-scraper`, $0.005 per reel, input
+`searchTerm` + `resultsLimit`): use 1 query a night from the lane A list. Keep only short
+vertical reels (under 90 s) from businesses selling a service or digital product. View counts
+may only appear inside `label`/`title` text; parse them when present, otherwise leave views
+blank. Download with yt-dlp from the public video URL (no login, no cookies).
+
+Skip any URL already in Reel Library. If the search output lacks follower counts, leave
+`followers` blank rather than spending extra Apify calls. Compute `views_per_follower` when known.
+Bucket each reel: `outperformer` (100K+ views, or 5x+ the creator's follower count) or `baseline`.
+Write the platform (`IG` or `FB`) in the Reel Library `platform` column (column Y).
 
 ## 3. Watch each reel
 Video links expire within hours, so download right after step 2.
@@ -70,10 +83,18 @@ Do this on Sundays, or whenever 15+ new rows have arrived since the last update:
   their results, when filled in). Our own results count more than anyone else's: that is
   the trial-and-error loop.
 - Rewrite the Golden Recipe tab (keep the header row). One row per rule with
-  `updated, section, rule, evidence_count, confidence (low/med/high), notes`.
+  `updated, section, rule, evidence_count, confidence (low/med/high), notes, platform`.
   Sections: Hook, First 3 seconds, Structure & pacing, On-screen text, Voiceover, Audio,
   CTA & funnel, Length, Caption, plus 2–3 **Experiment** rows (things to try next, with how
   we'll know if they worked). Drop rules the evidence no longer supports.
+- Fill the `platform` column (G) on every rule: `both`, `IG` or `FB`. Mark a rule IG-only or
+  FB-only only when the evidence differs by platform (e.g. FB winners run longer or use
+  captions for sound-off, IG winners lean on trends and sends).
+- Shade & Suite posts the SAME reel on Instagram and Facebook, which is a clean natural
+  experiment. If a Buffer connector is available here, pull each of our reels' views,
+  likes, comments and shares on both channels (Reels tab: Instagram post id in
+  buffer_post_id, Facebook id after "FB" in notes) and write a short "IG vs FB" note in the
+  Golden Recipe whenever one platform clearly beats the other for a hook type or topic.
 
 ## 5. Log
 Append a row to **Runs**: date, `reel-watcher`, reels studied, Apify reels billed,
