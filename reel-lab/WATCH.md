@@ -12,6 +12,8 @@ comment keyword (Ishaan replies by hand) or the link in bio.
   Apify reports low or no credit.
 - No Instagram login or cookies, no likes/follows/comments/DMs, never publish anything.
 - Delete each video after it is analyzed.
+- Disk guard: before starting, if C:\ReelLab is over 2 GB, clean `work\` and `inbox\` first;
+  never let it exceed 2 GB. The VM's disk sits on a nearly full Mac.
 
 ## 1. Budget check
 Read the Runs tab. Sum this month's `reel-watcher` rows. If 1,200 reels are already used,

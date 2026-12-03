@@ -17,6 +17,9 @@ truly needs him (a sign-in, an approval prompt). Report at the end in a short li
   comment or DM. Public video files only.
 - Never post anything. This machine studies; it does not publish.
 - Keep downloaded videos only until they are analyzed, then delete them.
+- **Disk space is tight.** This VM's disk lives on a nearly full Mac and a full disk crashes the VM.
+  Install only what's listed, use the smallest speech model that works (base.en), delete
+  installers and pip/winget caches after installing, and never let C:\ReelLab exceed 2 GB.
 
 ## 1. Working folder
 Create `C:\ReelLab` with subfolders `tools`, `inbox`, `work`, `notes`.
