@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-07-c",
+ "theme": "light",
+ "seed": 59,
+ "pillar": "offer",
+ "hook_formula": "Late-night moment question",
+ "slot": "20:43",
+ "scenes": [
+  {"type": "hook", "dur": 2.6, "kicker": "For suite stylists", "lines": ["Still typing", "your prices into", "DMs at 11pm?"], "accent": ["11pm"]},
+  {"type": "dms", "dur": 3.2, "title": "Example price DMs", "messages": [["@kay.b", "how much for a balayage?"], ["@mel_r", "price for a full color?"], ["@jess.t", "do u take a deposit?"]]},
+  {"type": "phone", "dur": 3.2, "screens": ["prices"], "caption": "Put every price on one page."},
+  {"type": "phone", "dur": 3.0, "screens": ["steps"], "tap": [0.38, 0.95, 1.7], "caption": "Deposit policy and Book button, right there."},
+  {"type": "number", "dur": 3.0, "above": "Founding price, first 3 stylists", "value": 300, "prefix": "$", "label": "one time, plus tax. Then $450.", "static": true},
+  {"type": "cta", "dur": 3.2, "big": ["Done typing", "prices?"], "sub": "Comment SITE and we'll mock up yours free. You see it before you pay anything.", "button": "Comment SITE"}
+ ],
+ "post": {
+  "caption": "Still typing your prices into DMs at 11pm?\n\nWe build one-page sites for suite and booth-rent stylists: every price, your best work, your deposit policy and a Book button.\n\nFounding price is $300 for the first 3 stylists, then $450. Optional care plan is $30/month. Plus tax.\n\nComment SITE and we'll mock up yours free. You see it before you pay anything.\n\n#suitestylist #salonsuite #boothrenter #phoenixhairstylist #hairstylistbusiness"
+ },
+ "example_dollars": [220, 170, 85, 55, 65, 45, 40]
+}
