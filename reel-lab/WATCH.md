@@ -66,14 +66,33 @@ Video links expire within hours, so download right after step 2.
    appears, b-roll vs screen recording vs talking, and pattern interrupts.
 4. Extract 16 kHz mono audio and transcribe it locally with timestamps. Decide: voiceover,
    music only, or both. Record the song or sound name if the actor's metadata has it.
-5. Analyze like a strategist:
-   - **Hook (0–3 s):** what is seen and said; type = question, bold claim, mistake/negative,
-     curiosity gap, direct callout ("Stylists:"), POV, number/list, before-after, visual shock.
-   - **Retention:** open loops, list countdowns, text reveals, cut rhythm, where the payoff
-     lands, what would make someone rewatch.
-   - **CTA and funnel:** wording, second it appears, comment keyword vs link in bio vs DM,
-     and how the caption supports it.
-   - **Why it worked** (or didn't), and **lessons** a faceless stylist-website reel could use.
+5. Analyze through the bridge, NOT with your own eyes (this saves Ishaan's Claude usage).
+   The Mac's bridge is shared into this VM: write requests to the bridge inbox share
+   (drive `I:`, or `\\VBOXSVR\bridge-inbox`) and read answers from the outbox share (drive `O:`,
+   or `\\VBOXSVR\bridge-outbox`, read-only). Protocol: `C:\ReelLab\notes\bridge.md` (write it
+   from this section the first time).
+   a. Build one request file `I:\reel-<shortcode>.json` (write to a temp name, then rename to .json):
+      {"id": "reel-<shortcode>", "to": "nemotron", "timeout": 300,
+       "images": [base64 of up to 4 contact sheets (JPEG, <= 1280 px wide)],
+       "system": "You are a short-form video strategist. Answer with ONE JSON object only.",
+       "prompt": "<the metadata (creator, views, likes, comments, shares, duration, platform),
+                  the scene-cut numbers from step 2, and the full timestamped transcript>
+                  Return JSON with keys: hook_0_3s (what is seen and said in the first 3 s),
+                  hook_type (question | bold claim | mistake/negative | curiosity gap |
+                  direct callout | POV | number/list | before-after | visual shock),
+                  on_screen_text (word for word, with timestamps), face_on_camera (yes/no),
+                  voiceover (yes/no + style), audio (voiceover/music/both + song if visible),
+                  structure (beats with timestamps), retention_devices, cta (wording, second,
+                  type: comment keyword | link in bio | DM), why_it_worked, lessons (for a
+                  faceless reel selling websites to suite hair stylists)."}
+   b. Poll `O:\reel-<shortcode>.json` every 3 s for up to 6 minutes. If `ok` is true, parse the
+      JSON in `output` (strip code fences first).
+   c. If it fails, times out or isn't valid JSON: send the same request with "to": "qwen"
+      (local, also vision-capable). If that fails too, do the analysis yourself and write
+      "fallback: claude" in the lessons cell. Never block the whole run on the bridge.
+   d. Only look at the contact sheets yourself in case c. Cut counts and timings come from
+      the scripts in steps 2–3, never from a model.
+   e. Never put Ishaan's home address in a request (the bridge refuses it anyway).
 6. Append one row to **Reel Library** (columns are already in row 1), then immediately do
    step 4 for this reel before moving to the next one.
 7. Delete the video. Keep contact sheets in `work\` for 14 days, then delete them.
