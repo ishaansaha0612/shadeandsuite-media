@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-07-b",
+ "theme": "dark",
+ "seed": 43,
+ "pillar": "demo",
+ "hook_formula": "Result-first number list",
+ "slot": "18:13",
+ "experiment": "EXP-2",
+ "scenes": [
+  {
+   "type": "phone",
+   "dur": 2.7,
+   "headline": "3 things a $300 site does while you're behind the chair",
+   "accent": [
+    "$300"
+   ],
+   "screens": [
+    "gallery",
+    "prices",
+    "steps"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 2.8,
+   "screens": [
+    "prices"
+   ],
+   "caption": "1. Shows every price before anyone has to DM."
+  },
+  {
+   "type": "phone",
+   "dur": 2.6,
+   "screens": [
+    "gallery"
+   ],
+   "caption": "2. Puts your best work up top."
+  },
+  {
+   "type": "phone",
+   "dur": 2.9,
+   "screens": [
+    "steps"
+   ],
+   "tap": [
+    0.38,
+    0.95,
+    1.6
+   ],
+   "caption": "3. A Book button, with your deposit policy right there."
+  },
+  {
+   "type": "number",
+   "dur": 2.8,
+   "above": "Founding price, first 3 stylists",
+   "value": 300,
+   "prefix": "$",
+   "label": "one time, plus tax. Then $450.",
+   "static": true
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "big": [
+    "Want this",
+    "site for you?"
+   ],
+   "sub": "Comment SITE and we'll mock up yours free. You see it before you pay anything.",
+   "button": "Comment SITE"
+  }
+ ],
+ "post": {
+  "caption": "3 things a $300 site does while you're behind the chair.\n\nPrices first. All of them, so a client can see what it costs before she ever DMs you. Then your best work up top, and a Book button sitting right next to your deposit and cancel policy.\n\nFounding price is $300 for the first 3 stylists, then $450, plus tax.\n\nComment SITE and we'll mock up yours free. You see it before you pay anything.\n\n#suitestylist #salonsuite #boothrenter #chicagohairstylist #hairstylistbusiness"
+ },
+ "example_dollars": [
+  220,
+  170,
+  85,
+  55,
+  65,
+  45,
+  40
+ ]
+}

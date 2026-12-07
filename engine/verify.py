@@ -49,7 +49,7 @@ def frames(mp4, every=0.5):
 def all_text(spec):
     bits = []
     for sc in spec["scenes"]:
-        for k in ("kicker", "caption", "sub", "title", "text", "label", "above", "button", "label_text"):
+        for k in ("kicker", "headline", "caption", "sub", "title", "text", "label", "above", "button", "label_text"):
             if sc.get(k):
                 bits.append(str(sc[k]))
         for k in ("lines", "items", "big"):
@@ -129,11 +129,15 @@ def main(spec_path, out_dir):
 
     # content rules
     scenes = spec["scenes"]
-    if scenes[0]["type"] != "hook":
+    # a result-first opener (phone scene with a headline) counts as the hook
+    hook_lines = scenes[0].get("lines", [])
+    if scenes[0]["type"] == "phone" and scenes[0].get("headline"):
+        hook_lines = [scenes[0]["headline"]]
+    elif scenes[0]["type"] != "hook":
         fails.append("first scene must be the hook")
     if scenes[-1]["type"] != "cta":
         fails.append("last scene must be the single call to action")
-    hook_words = sum(len(l.split()) for l in scenes[0].get("lines", []))
+    hook_words = sum(len(l.split()) for l in hook_lines)
     if hook_words > 12:
         fails.append(f"hook is {hook_words} words (max 12)")
     for i, sc in enumerate(scenes):
@@ -171,7 +175,7 @@ def main(spec_path, out_dir):
         if sc["type"] == "phone" and "hero" in sc.get("screens", []):
             fails.append("phone scene uses the hero screen (shows the sample site's made-up review count)")
     # the instagram-agent-skill tools
-    hs = run_tool(os.path.join(TOOLS, "ig-reel", "hookscore.py"), " ".join(scenes[0].get("lines", [])))
+    hs = run_tool(os.path.join(TOOLS, "ig-reel", "hookscore.py"), " ".join(hook_lines))
     try:
         score = hs[0]["score"] if isinstance(hs, list) else hs.get("score", hs.get("results", [{}])[0].get("score"))
     except Exception:

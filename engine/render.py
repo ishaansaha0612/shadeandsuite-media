@@ -296,7 +296,18 @@ def s_dms(im, t, dur, sc, theme, ev):
 
 def s_phone(im, t, dur, sc, theme, ev):
     th = THEMES[theme]
-    fr, (sx, sy), (sw, sh), mask = phone_frame(880)
+    head = sc.get("headline")  # result-first opener: hook text on screen at frame 0, phone below
+    top_y = 250
+    if head:
+        hd = ImageDraw.Draw(im, "RGBA")
+        accents = {norm(a) for a in sc.get("accent", [])}
+        hf, hl, hs = fit(head, SAFE[2] - SAFE[0], 300, 92, 60, lambda s: disp(s, 720), 1.04)
+        hlh = int(hs * 1.04)
+        for (w, x, y) in words_layout(hl, hf, hs, SAFE[0], 262, hlh):
+            col = th["acc"] if norm(w) in accents else th["fg"]
+            hd.text((x, y), w, font=hf, fill=rgb(col))
+        top_y = 262 + hlh * len(hl) + 30
+    fr, (sx, sy), (sw, sh), mask = phone_frame(int((1400 - top_y - 60) / 0.94) if head else 880)
     screens = sc["screens"]
     per = dur / len(screens)
     idx = min(len(screens) - 1, int(t / per))
@@ -321,18 +332,18 @@ def s_phone(im, t, dur, sc, theme, ev):
         r = 20 + 60 * k
         pd.ellipse((cx_ - r, cy_ - r, cx_ + r, cy_ + r), fill=(255, 255, 255, int(150 * (1 - k))))
         pd.ellipse((cx_ - 22, cy_ - 22, cx_ + 22, cy_ + 22), fill=(255, 255, 255, int(200 * (1 - k))))
-    k = ease_out(t / 0.4)
+    k = 1.0 if head else ease_out(t / 0.4)
     scale = 0.92 + 0.08 * k + 0.015 * (t / dur)
     pw, ph_ = int(phone.width * scale), int(phone.height * scale)
     phone = phone.resize((pw, ph_), Image.BILINEAR)
     x = CX - pw // 2
-    y = 250 + int((1 - k) * 80)
+    y = (top_y + 4 - 50 if head else 250) + int((1 - k) * 80)
     im.alpha_composite(phone, (x, y))
     if sc.get("label", True):
         d = ImageDraw.Draw(im, "RGBA")
         lab = sc.get("label_text", "Sample site for a made-up stylist")
         lf = body(26, 600)
-        d.text((CX - tw(lab, lf) / 2, 252), lab, font=lf, fill=rgb(th["sub"], 230))
+        d.text((CX - tw(lab, lf) / 2, top_y - 8 if head else 252), lab, font=lf, fill=rgb(th["sub"], 230))
 
 
 def s_statement(im, t, dur, sc, theme, ev):
