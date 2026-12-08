@@ -1,0 +1,102 @@
+{
+ "spec": {
+  "id": "2026-12-08-b",
+  "theme": "violet",
+  "seed": 71,
+  "pillar": "demo",
+  "hook_formula": "Price-plus-outcome hook",
+  "slot": "18:13",
+  "experiment": "",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "For suite stylists",
+    "lines": [
+     "$300 puts every price",
+     "on one page,",
+     "out of your DMs."
+    ],
+    "accent": [
+     "$300",
+     "DMs"
+    ]
+   },
+   {
+    "type": "phone",
+    "dur": 3.2,
+    "screens": [
+     "prices"
+    ],
+    "caption": "Every price on one page, before she DMs."
+   },
+   {
+    "type": "phone",
+    "dur": 3.0,
+    "screens": [
+     "gallery"
+    ],
+    "caption": "Your best work up top, not buried in highlights."
+   },
+   {
+    "type": "phone",
+    "dur": 3.2,
+    "screens": [
+     "steps"
+    ],
+    "tap": [
+     0.38,
+     0.95,
+     1.8
+    ],
+    "caption": "Book button, deposit policy, all on one screen."
+   },
+   {
+    "type": "number",
+    "dur": 3.0,
+    "above": "Founding price, first 3 stylists",
+    "value": 300,
+    "prefix": "$",
+    "label": "one time, plus tax. Then $450.",
+    "static": true
+   },
+   {
+    "type": "cta",
+    "dur": 3.2,
+    "big": [
+     "Out of",
+     "your DMs?"
+    ],
+    "sub": "Comment SITE and we'll mock up yours free. You see it before you pay anything.",
+    "button": "Comment SITE"
+   }
+  ],
+  "post": {
+   "caption": "$300 puts every price on one page, out of your DMs.\n\nWe build one-page sites for suite and booth-rent stylists. Every price listed. Your best work up top. Your deposit and cancel policy where she sees it before she books, plus a Book button on every screen.\n\nFounding price is $300 for the first 3 stylists, then $450. Plus tax.\n\nComment SITE and we'll mock up yours free. You see it before you pay anything.\n\n#suitestylist #salonsuite #boothrenter #houstonhairstylist #hairstylistbusiness"
+  },
+  "example_dollars": [
+   40,
+   45,
+   55,
+   65,
+   85,
+   170,
+   220
+  ]
+ },
+ "issues": [],
+ "hookscore": 81.4,
+ "human_score": 73.4,
+ "hook_options": [
+  "$300 puts every price on one page, out of your DMs.",
+  "You've got a booking link and a DM folder full of prices.",
+  "One page, every price, so your phone stops buzzing at 11pm."
+ ],
+ "status": "ok",
+ "drafted_at": "2026-12-07T23:21:57",
+ "drafted_by": "deepseek (Mac)",
+ "experiment_row": "",
+ "recipe_rules_applied": [
+  "End with a comment keyword ('Comment SITE') both as end text"
+ ]
+}
