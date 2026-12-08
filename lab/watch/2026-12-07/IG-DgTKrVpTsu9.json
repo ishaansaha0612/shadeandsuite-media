@@ -1,0 +1,107 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgTKrVpTsu9/",
+ "shortcode": "DgTKrVpTsu9",
+ "creator": "@xojasshardae",
+ "posted": "2026-11-28",
+ "views": 379177,
+ "likes": 4712,
+ "comments": 1820,
+ "shares": 1580,
+ "duration_s": 6.2,
+ "caption": "I used to think I needed the perfect content, the perfect ring light, the perfect 6 hours a day I don\u2019t have.\n\nI didn\u2019t.\n\nI started posting in the cracks of my lunch break and walking my dog, still figuring it out as I go.\n\nIf you\u2019ve been waiting for the \u201cright time\u201d to try something new for yourself - girl, this is me begging you to just start. Messy, unfinished, 9-5 job hours and all.\n\nComment \u201cNEW\u201d and I\u2019ll send you the blueprint I followed to get started - no perfect plan required.",
+ "audio": "Original audio",
+ "query": "faceless marketing",
+ "lane": "B",
+ "studied_at": "2026-12-07T13:23:23",
+ "cut_count": 0,
+ "avg_shot_s": 6.2,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "(dramatic music)"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A woman sits with her back to the camera at a kitchen island working on a laptop while a white dog sleeps on a rug in the foreground. On-screen text reads: \"I'm begging you... Start a new faceless Instagram account. Block everyone you know. Post 2, simple 5-7 second reels a day. You could make 5k while you're still living your life and no one even has to know it's you.\" Only dramatic music plays; no voiceover.",
+  "hook_type": "bold claim",
+  "on_screen_text": [
+   {
+    "t": "0-5.9s",
+    "text": "I'm begging you...\nStart a new faceless\nInstagram account.\nBlock everyone you know.\nPost 2, simple 5-7 second\nreels a day.\n\nYou could make 5k while\nyou're still living your life\nand no one even has to\nknow it's you."
+   }
+  ],
+  "face_on_camera": "no",
+  "voiceover": "no \u2014 dramatic music only",
+  "audio": "music",
+  "structure": [
+   {
+    "t": "0-3s",
+    "beat": "Woman at kitchen island with laptop; dog sleeping. Contrarian text overlay introduces the faceless IG blueprint and anonymous $5k claim."
+   },
+   {
+    "t": "3-5s",
+    "beat": "Dog wakes up and sits; woman remains at counter. Text persists without cuts, holding attention on the income claim."
+   },
+   {
+    "t": "5-5.9s",
+    "beat": "Woman stands; dog walks toward camera. Video ends on same text, reinforcing the 'just start' message."
+   }
+  ],
+  "retention_devices": [
+   "Single continuous shot with subtle movement (dog waking) prevents scroll-away.",
+   "High-contrast text overlay remains on screen for the full 6 seconds for readability.",
+   "Contrarian hook \u2014 block everyone you know, make $5k anonymously \u2014 creates an immediate curiosity gap.",
+   "Emotional direct address (\"I'm begging you\") builds urgency and parasocial trust.",
+   "Lo-fi, relatable setting (no ring light, kitchen counter, 9-5 vibe) lowers perceived barrier to entry.",
+   "Loopable dog movement encourages rewatches."
+  ],
+  "cta": {
+   "wording": "Comment \"NEW\" and I'll send you the blueprint I followed to get started - no perfect plan required.",
+   "second": 5.9,
+   "type": "comment keyword"
+  },
+  "why_it_worked": [
+   "Removes the perfectionism barrier: \"messy, unfinished, 9-5 hours and all\" resonates with overwhelmed viewers.",
+   "Specific, believable income claim ($5k) paired with anonymity (\"no one even has to know\") reduces fear of judgment.",
+   "Contrarian advice (\"block everyone you know\") stops the scroll and feels like insider knowledge.",
+   "Native lo-fi aesthetic requires no production, making the tactic feel immediately copyable.",
+   "Comment-keyword CTA drove 1,820 comments and 1,580 shares, strongly signaling engagement to Instagram's algorithm.",
+   "Emotional direct address creates a parasocial plea rather than a generic sales pitch."
+  ],
+  "lessons": [
+   "Hook with a contrarian, niche-specific claim: e.g., \"You don't need to show your face or dance to get suite stylist clients.\"",
+   "Use a specific income anchor: \"One website client pays for the entire site\" makes the value concrete.",
+   "Film lo-fi on your phone between clients or during your 9-5; emphasize that messy and unfinished is fine.",
+   "Show a screen-recorded stylist website coming together in under 60 seconds to prove ease of setup.",
+   "Address the stylist's fear of tech: the website works facelessly and doesn't require being on camera.",
+   "Use a comment-keyword CTA: \"Comment SITE and I'll DM the suite stylist website checklist\" to drive comments and DMs.",
+   "Keep the reel under 7 seconds with one continuous shot and subtle background movement for loopability and retention."
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 3,
+   "note": "First-frame hook text uses a specific money anchor ('$5k'), supporting the value-anchor rule."
+  },
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "Opens on a woman/laptop/dog with full-screen text, not the finished result or a moving website; this 379k-view reel shows result-first is not required for a text-hook open."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "For a faceless website offer, a 5-7s single continuous lo-fi shot with a full-screen contrarian direct-address text hook ('I'm begging you...') and a specific money payoff ('one $300 site pays for the month') can carry the open; no face or voiceover needed.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP-3: Open with 'I'm begging you... stop sending suite stylists to a link in bio. Post 2 simple 5-7s reels a day; one $300 site client pays for the month.' Single continuous lo-fi shot (stylist at laptop/counter, pet movement), music only, end 'Comment SITE'.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

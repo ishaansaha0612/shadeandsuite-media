@@ -1,0 +1,136 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgDZkpuhIuY/",
+ "shortcode": "DgDZkpuhIuY",
+ "creator": "@polanaeem.tech",
+ "posted": "2026-11-22",
+ "views": 1122256,
+ "likes": 18810,
+ "comments": 1719,
+ "shares": 12540,
+ "duration_s": 6.4,
+ "caption": "This isn\u2019t a cookie ad. It\u2019s a WEBSITE. \ud83c\udf6a\ud83d\udd25\n\nWhat if scrolling through a website could build your dessert right in front of you?\n\nFor MELT, one chocolate chip cookie becomes the ultimate s\u2019mores sandwich.\n\n A freshly baked cookie.\n Rich chocolate layers.\n A toasted marshmallow.\n One final cookie on top.\n\nAll coming together as you scroll.\n\nOne product. One continuous journey. One delicious final reveal.\n\nBecause a great website shouldn't just showcase your product \u2014 it should make people crave it.\n\nWould you take a bite? \n\nDM me \u201cWEBSITE\u201d if you want your brand to stand out like this.\n\n#webdesign #websitedesign #webdevelopment #uidesign #uxdesign",
+ "audio": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score] - Justice, Tame Impala, SZA, Grand Theft Auto VI",
+ "query": "web designer for small business",
+ "lane": "A",
+ "studied_at": "2026-12-07T13:31:59",
+ "cut_count": 1,
+ "avg_shot_s": 3.2,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "\u266a Only love never has a chance \u266a"
+  },
+  {
+   "t": "00:04",
+   "text": "\u266a Only drugs and surprise \u266a"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A MacBook screen displays a premium cookie website scrolling automatically. Headline text reads \"MADE TO MELT.\" beside a chocolate chip cookie, then shifts to a dark background reading \"DARK AT HEART.\" No face appears, and there is no spoken voiceover\u2014only music with lyrics \"Only love never has a chance.\"",
+  "hook_type": "curiosity gap",
+  "on_screen_text": [
+   {
+    "t": "0.0",
+    "text": "MELT\nMADE TO MELT."
+   },
+   {
+    "t": "0.5",
+    "text": "MELT\nMADE TO MELT."
+   },
+   {
+    "t": "1.0",
+    "text": "MELT\nMADE TO MELT."
+   },
+   {
+    "t": "1.5",
+    "text": "MELT\nDARK AT HEART."
+   },
+   {
+    "t": "2.0",
+    "text": "MELT\nDARK AT HEART."
+   },
+   {
+    "t": "2.5",
+    "text": "MELT\nTOASTED TO PERFECTION."
+   },
+   {
+    "t": "3.0",
+    "text": "MELT\nTOASTED TO PERFECTION."
+   },
+   {
+    "t": "5.0",
+    "text": "MELT\nFEEL THE MELT."
+   },
+   {
+    "t": "6.1",
+    "text": "MELT\nONE BITE, PURE MELT.\nIMPOSSIBLE TO RESIST."
+   }
+  ],
+  "face_on_camera": "no",
+  "voiceover": "no",
+  "audio": "music",
+  "structure": [
+   {
+    "t": "0.0-1.5",
+    "beat": "Hook: hero section \"MADE TO MELT.\" with cookie on laptop screen"
+   },
+   {
+    "t": "1.5-2.5",
+    "beat": "Scroll to dark chocolate variant \"DARK AT HEART.\""
+   },
+   {
+    "t": "2.5-5.0",
+    "beat": "Product build-up: \"TOASTED TO PERFECTION.\" marshmallow and chocolate layers appear"
+   },
+   {
+    "t": "5.0-5.27",
+    "beat": "Assembled s'mores sandwich: \"FEEL THE MELT.\""
+   },
+   {
+    "t": "5.27-6.385",
+    "beat": "Scene cut to final plated reveal: \"ONE BITE, PURE MELT.\" / \"IMPOSSIBLE TO RESIST.\""
+   }
+  ],
+  "retention_devices": [
+   "Progressive scroll-reveal builds the dessert layer by layer, creating a completion urge",
+   "Satisfying section transitions on a high-end website mockup demonstrate UI skill visually",
+   "Trending GTAVI/Justice audio with recognizable vocals boosts discoverability",
+   "Short 6.4s duration encourages looped rewatches",
+   "Caption surprise: \"This isn't a cookie ad. It's a WEBSITE.\" reframes the content",
+   "High-contrast food photography makes the product craveable"
+  ],
+  "cta": {
+   "wording": "DM me \"WEBSITE\" if you want your brand to stand out like this.",
+   "second": "caption (posted with video), no on-screen timestamp",
+   "type": "DM / comment keyword"
+  },
+  "why_it_worked": "The reel makes web design feel sensory and edible. By showing a cookie being assembled scroll-by-scroll, it demonstrates interactive design skill without explaining it. The curiosity gap in the caption stops the scroll, the satisfying build keeps eyes until the final reveal, and the trending audio drives reach. The under-7-second length and seamless loop invite repeat views, boosting algorithmic performance.",
+  "lessons": "For a faceless website reel targeting hair stylists: (1) Screen-record a salon website appearing section by section as if scrolling builds the booking page or portfolio. (2) Use a hook caption like \"This isn't a salon ad. It's a WEBSITE.\" (3) Pair with trending audio and match cuts to the beat. (4) End on the complete revealed site\u2014services, prices, or a transformation reveal. (5) CTA: ask viewers to DM a keyword like \"SITE\" or \"BOOK.\" (6) Keep it under 7 seconds so it loops. (7) No face needed\u2014let the beautiful UI and transitions carry the video."
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 2,
+   "note": "Opens at 0.0 on a moving, already-built cookie-site hero ('MADE TO MELT.') with no title card; the face never appears and explanation is deferred."
+  },
+  {
+   "op": "contradict",
+   "row": 3,
+   "note": "Hook text is only product headlines ('MADE TO MELT.' / 'DARK AT HEART.'); no dollar value or niche name appears, yet the reel has 1.12M views. The niche is shown visually instead."
+  },
+  {
+   "op": "contradict",
+   "row": 5,
+   "note": "CTA is caption-only 'DM me \"WEBSITE\"...' with no on-screen end text and no comment keyword, yet it drove 1.12M views. On-screen 'Comment SITE' is not mandatory for this IG format."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "For faceless IG website reels, put the curiosity-gap reframe in the caption (e.g. \"This isn't a salon ad. It's a WEBSITE.\"), keep on-screen text as the suite-stylist site's own headlines, and use a ~6-7s loopable screen scroll with no voiceover.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

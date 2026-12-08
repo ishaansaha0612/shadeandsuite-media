@@ -1,0 +1,137 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DfqOgGco3yg/",
+ "shortcode": "DfqOgGco3yg",
+ "creator": "@niki.aroca",
+ "posted": "2026-11-12",
+ "views": 707174,
+ "likes": 20871,
+ "comments": 108,
+ "shares": null,
+ "duration_s": 29.3,
+ "caption": "Save this for you next vibecoded project. (don\u2019t recommend vobecoding unless you have a dev)\n\n#business #businessowner #agency #webdesign #vibecoding",
+ "audio": "Original audio",
+ "query": "web designer for small business",
+ "lane": "A",
+ "studied_at": "2026-12-07T13:33:33",
+ "cut_count": 0,
+ "avg_shot_s": 29.3,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "Hey Claude, I don't want my vibe-coded website to get sued, so please, add a privacy policy page."
+  },
+  {
+   "t": "00:04",
+   "text": "Add a terms and conditions page, add a cookie policy."
+  },
+  {
+   "t": "00:06",
+   "text": "Check if I need cookie consent, add a refund policy, add form consent, only collect necessary data."
+  },
+  {
+   "t": "00:10",
+   "text": "Check analytics tracking, check third-party embeds, make the site accessible, add alt text, check color contrast, make forms keyboard-friendly, use clear button labels, remove fake reviews, remove unsupported claims, add business details, check copyright images, check applicable local laws, and flag any other legal risks."
+  },
+  {
+   "t": "00:27",
+   "text": "and please, as usual, make no mistakes."
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A young man with a microphone faces the camera against a dark curtain. On-screen title reads \"20 things to ask Claude so your site doesn't get sued (give this to Claude/ChatGPT)\" with an empty numbered list 1\u201320. He says: \"Hey Claude, I don't want my vibe-coded website to get sued, so please, add a privacy policy page.\"",
+  "hook_type": "direct callout",
+  "on_screen_text": [
+   {
+    "t": "00:00",
+    "text": "Hey Claude, I don't want my vibe-coded website to get sued, so please, add a privacy policy page."
+   },
+   {
+    "t": "00:04",
+    "text": "Add a terms and conditions page, add a cookie policy."
+   },
+   {
+    "t": "00:06",
+    "text": "Check if I need cookie consent, add a refund policy, add form consent, only collect necessary data."
+   },
+   {
+    "t": "00:10",
+    "text": "Check analytics tracking, check third-party embeds, make the site accessible, add alt text, check color contrast, make forms keyboard-friendly, use clear button labels, remove fake reviews, remove unsupported claims, add business details, check copyright images, check applicable local laws, and flag any other legal risks."
+   },
+   {
+    "t": "00:27",
+    "text": "and please, as usual, make no mistakes."
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "yes + conversational, direct-to-camera, urgent but calm rapid-list delivery",
+  "audio": "voiceover",
+  "structure": [
+   {
+    "t": "0-3s",
+    "beat": "Hook: direct ask to Claude about privacy policy; title card and numbered list appear"
+   },
+   {
+    "t": "3-10s",
+    "beat": "Rapid list build: terms & conditions, cookie policy, cookie consent, refund policy, form consent, data minimization"
+   },
+   {
+    "t": "10-27s",
+    "beat": "Compliance rapid-fire: analytics, third-party embeds, accessibility, alt text, color contrast, keyboard-friendly forms, clear button labels, fake reviews, unsupported claims, business details, copyright images, local laws, other legal risks"
+   },
+   {
+    "t": "27-29s",
+    "beat": "Outro tag: \"make no mistakes\"; full 20-item checklist visible"
+   }
+  ],
+  "retention_devices": [
+   "Numbered list build-up (1\u201320) creates curiosity to see the full checklist",
+   "Visual overlays of actual policy pages and site elements (privacy policy, terms, cookie consent, alt text, buttons)",
+   "Fear/urgency framing (\"doesn't get sued\") triggers immediate relevance",
+   "Fast, breathless pacing with one new item every 1\u20132 seconds",
+   "Save-worthy caption encourages bookmarks",
+   "Direct address to AI tool makes it feel like a copy-paste prompt tutorial",
+   "Progressive list reveal rewards watchers who stay until item 20"
+  ],
+  "cta": {
+   "wording": "Save this for you next vibecoded project.",
+   "second": "caption / throughout",
+   "type": "none"
+  },
+  "why_it_worked": "High-stakes legal hook grabs attention instantly; the 20-item checklist feels high-value and bookmarkable; positioning Claude as the executor lowers perceived effort; direct-to-camera mic setup builds authority; progressive visual list rewards completion; tapping into the trending \"vibecoding\" niche with a concrete compliance angle makes it shareable for business owners.",
+  "lessons": [
+   "Open with a fear-based hook specific to stylists: \"Your salon website could be losing bookings because it's missing X.\"",
+   "Use a numbered checklist format (e.g., \"7 must-haves on every hair stylist website\") that builds item-by-item on screen.",
+   "Show real website mockups or screen recordings as overlays rather than just a talking head.",
+   "Keep pacing tight\u2014introduce one new checklist item every 1\u20132 seconds to prevent scrolling.",
+   "End with a short, repeatable tagline for brand recall.",
+   "Write a caption that explicitly tells viewers to save or bookmark the reel.",
+   "Reference a specific tool or platform stylists use (e.g., Shopify, Squarespace, Wix, Booksy).",
+   "Use clear, upbeat voiceover even if faceless; on-screen text must carry the full message."
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "IG reel reached 707k views opening on a title card + talking head ('20 things to ask Claude...'), with no finished site on screen in the first second; this undercuts 'never on a title card' as a universal hook rule."
+  },
+  {
+   "op": "contradict",
+   "row": 3,
+   "note": "The hook text has no money value or stylist niche name; it uses a tool name ('Claude') plus legal fear ('so your site doesn't get sued') and still hit 707k views."
+  },
+  {
+   "op": "contradict",
+   "row": 4,
+   "note": "The winning reel is a 29s numbered checklist with no plain->better visual transformation and no sub-20s loop; value came from list density and progressive reveal, not a transformation arc."
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP: Faceless fear/risk hook + numbered save-worthy checklist for suite stylists: '7 things your suite-stylist website must have (or it's costing you bookings)'; keep a persistent 1-7 counter, reveal one item every 1-2s over real site screenshots/mockups, end on a repeated tagline, and put 'Save this for your next site refresh' in the caption; test against EXP-1/EXP-2.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

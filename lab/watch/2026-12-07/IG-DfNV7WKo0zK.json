@@ -1,0 +1,106 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DfNV7WKo0zK/",
+ "shortcode": "DfNV7WKo0zK",
+ "creator": "@herdigitaleras",
+ "posted": "2026-11-15",
+ "views": 553963,
+ "likes": 6685,
+ "comments": 0,
+ "shares": 6658,
+ "duration_s": 10.0,
+ "caption": "Here\u2019s exactly how \ud83d\udc47\n\nI started this page after getting laid off from my project manager job. No audience. No face on camera. No idea what I was doing.\n\nMy first sale came when I had 50 followers, from someone who never sent me a single DM. That\u2019s when I realised a small faceless page can sell.\n\nIf I were starting from zero tonight, these are the 7 steps I\u2019d follow:\n\n(Save this so you can come back to it)\n\n1\ufe0f\u20e3 Pick one niche\n\nIt doesn\u2019t need to be perfect, just a clear starting point: who you want to reach, what problem you help with, and why your content is useful to them. It gets clearer the more you post.\n\n2\ufe0f\u20e3 Know who you\u2019re talking to\n\nGo beyond age and location. What are they stuck on? What have they already tried? What would make them stop scrolling?\n\n3\ufe0f\u20e3 Set up a new Instagram page\n\nPick a simple username and a profile picture that fits your page (a logo or stock image works). Write a bio that says who you help and how.\n\n4\ufe0f\u20e3 Post short faceless reels\n\n6\u20137 seconds. B-roll with one clear text hook. You don\u2019t need to talk to the camera.\n\n5\ufe0f\u20e3 Document the journey\n\nWhy you started. What you\u2019re learning. What isn\u2019t working yet. People follow a process, not a highlight reel.\n\n6\ufe0f\u20e3 Have something to sell\n\nWatch what your audience saves, comments on and asks in DMs. Those questions tell you what your first product should be.\n\n7\ufe0f\u20e3 Stay long enough to see what works\n\nTrack your views, saves, shares, follows, leads and sales. Keep the topics and hooks that land and drop the rest.\n",
+ "audio": "Cinnamon & Coffee - Vintage Relaxation",
+ "query": "faceless marketing",
+ "lane": "B",
+ "studied_at": "2026-12-07T13:18:46",
+ "cut_count": 0,
+ "avg_shot_s": 10.0,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "\u266a\u266a"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "Seen: Hands form a heart shape over rumpled white bedsheets in warm, desaturated morning light. Persistent text overlay reads \"Cancel your plans tonight\" with bullets \"Start a new Instagram page\", \"Block everyone you know\", \"Post daily faceless reels\", followed by \"Your life could look completely different 6 months from now.\" and \"Use these 7 steps to get started \u2193\". Said: No speech; only music notes (\u266a\u266a) appear in the transcript.",
+  "hook_type": "direct callout",
+  "on_screen_text": [
+   {
+    "t": "0.0-9.7s",
+    "text": "Cancel your plans tonight\n\u2022 Start a new Instagram page\n\u2022 Block everyone you know\n\u2022 Post daily faceless reels\n\nYour life could look completely different 6 months from now.\n\nUse these 7 steps to get started \u2193"
+   }
+  ],
+  "face_on_camera": "no",
+  "voiceover": {
+   "present": false,
+   "style": "none"
+  },
+  "audio": "music",
+  "structure": [
+   {
+    "t": "0-3s",
+    "beat": "Hook text over heart-shaped hands on bedsheets"
+   },
+   {
+    "t": "3-5s",
+    "beat": "Same text over crumpled duvet and sweatpants"
+   },
+   {
+    "t": "5-7s",
+    "beat": "Same text over pajama shirt and lit candle"
+   },
+   {
+    "t": "7-9.7s",
+    "beat": "Same text over flowers, coffee cup, and hands holding mug; fades to black"
+   }
+  ],
+  "retention_devices": [
+   "Persistent bullet-list text across all scene cuts so viewers can read without re-watching",
+   "Faceless slow-morning B-roll creates aspirational, low-friction viewing",
+   "\"7 steps\" listicle format triggers saves for later reference",
+   "Down-arrow CTA implies a bio link without breaking visual flow",
+   "Warm, desaturated aesthetic matches \"Cinnamon & Coffee\" audio for mood cohesion"
+  ],
+  "cta": {
+   "wording": "Use these 7 steps to get started \u2193",
+   "second": "0-9.7s (on-screen throughout)",
+   "type": "link in bio"
+  },
+  "why_it_worked": "The hook is a direct command (\"Cancel your plans tonight\") that interrupts scrolling by speaking to the viewer's evening plans. The faceless, aesthetic B-roll plus a clear numbered framework makes the content feel both aspirational and actionable. The near 1:1 share-to-like ratio (6,658 shares vs 6,685 likes) shows viewers tag friends who want to start anonymous pages, while the persistent save-worthy checklist drives algorithmic reach.",
+  "lessons": [
+   "Open with a niche-specific direct callout (e.g., \"Stop relying on walk-ins and start booking online\")",
+   "Use salon interior B-roll (chairs, mirrors, product shelves) with no face on camera",
+   "Keep one block of text on screen for 3+ seconds per beat so it is read once",
+   "Frame the service as a numbered checklist (\"5 steps to a booked-out stylist website\") to drive saves",
+   "End with a persistent arrow/text pointing to the bio link for website inquiries",
+   "Use relaxed, lo-fi audio that fits a spa/salon mood",
+   "Document the build process facelessly to build trust without showing your face"
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "IG, 553,963 views: opens on hands forming a heart over bedsheets with a text card ('Cancel your plans tonight' + bullets) held 0-9.7s. No finished result or product on screen at any point, faceless, music-only. Result-first is not required for this format; a mood B-roll + text-card hook carried the scroll-stop. Does not prove result-first fails, but weakens 'never on a title card' as a hard rule."
+  },
+  {
+   "op": "contradict",
+   "row": 3,
+   "note": "Same IG reel (553,963 views): hook text is 'Cancel your plans tonight' \u2014 no money value and no niche name, yet it outperformed on shares (6,658 shares vs 6,685 likes). A direct command aimed at the viewer's evening plans substituted for the money/niche anchor. Keep row 3 as one option, not a requirement."
+  },
+  {
+   "op": "add_rule",
+   "section": "Structure & pacing",
+   "rule": "Keep one block of on-screen text on screen for the whole reel (or 3+ seconds per beat) instead of swapping many short captions; frame the offer as a numbered checklist ('5 steps to a booked-out suite site'). Read-once text plus a save-worthy list drove 6,658 shares on a 553k faceless IG reel with no voiceover.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP-3 Direct-callout checklist: faceless salon B-roll (chairs, mirrors, product shelves), persistent text card with a command hook ('Cancel your bookings chaos tonight' / 'Stop relying on walk-ins'), 5-step numbered list to a booked-out suite site, closed loop with down-arrow 'Start here \u2193' to bio link, lo-fi audio, no voiceover.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}
