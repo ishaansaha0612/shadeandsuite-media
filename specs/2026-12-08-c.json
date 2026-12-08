@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-08-c",
+ "theme": "dark",
+ "seed": 83,
+ "pillar": "offer",
+ "hook_formula": "Save checklist count",
+ "slot": "20:43",
+ "experiment": "EXP checklist",
+ "scenes": [
+  {
+   "type": "phone",
+   "dur": 2.4,
+   "headline": "7 things your suite site should show before she books",
+   "accent": [
+    "7"
+   ],
+   "screens": [
+    "gallery",
+    "prices"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 1.7,
+   "screens": [
+    "gallery"
+   ],
+   "caption": "1/7  Your best work"
+  },
+  {
+   "type": "phone",
+   "dur": 1.7,
+   "screens": [
+    "prices"
+   ],
+   "caption": "2/7  Every price"
+  },
+  {
+   "type": "phone",
+   "dur": 1.7,
+   "screens": [
+    "prices"
+   ],
+   "caption": "3/7  How long each service takes"
+  },
+  {
+   "type": "phone",
+   "dur": 1.7,
+   "screens": [
+    "steps"
+   ],
+   "caption": "4/7  Your deposit amount"
+  },
+  {
+   "type": "phone",
+   "dur": 1.7,
+   "screens": [
+    "steps"
+   ],
+   "caption": "5/7  Your cancel policy"
+  },
+  {
+   "type": "phone",
+   "dur": 1.7,
+   "screens": [
+    "steps"
+   ],
+   "caption": "6/7  Your late policy"
+  },
+  {
+   "type": "phone",
+   "dur": 2.0,
+   "screens": [
+    "steps"
+   ],
+   "caption": "7/7  A Book button on every screen",
+   "tap": [
+    0.38,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "big": [
+    "All 7 on",
+    "your site?"
+   ],
+   "sub": "Comment SITE and we'll mock up yours free. You see it before you pay anything.",
+   "button": "Comment SITE"
+  }
+ ],
+ "post": {
+  "caption": "7 things your suite site should show before she books.\n\nBest work, every price, how long it takes, your deposit, cancel and late policies, and a Book button on every screen.\n\nWe build that page for suite and booth-rent stylists. Founding price is $300 for the first 3 stylists, then $450, plus tax.\n\nComment SITE and we'll mock up yours free. You see it before you pay anything.\n\n#suitestylist #salonsuite #boothrenter #atlantahairstylist #hairstylistbusiness"
+ },
+ "example_dollars": [
+  220,
+  170,
+  85,
+  55,
+  65,
+  45,
+  40
+ ]
+}
