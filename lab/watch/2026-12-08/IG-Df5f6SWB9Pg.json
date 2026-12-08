@@ -1,0 +1,202 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/Df5f6SWB9Pg/",
+ "shortcode": "Df5f6SWB9Pg",
+ "creator": "@gab.10x",
+ "posted": "2026-11-22",
+ "views": 326181,
+ "likes": 4440,
+ "comments": 9178,
+ "shares": 7928,
+ "duration_s": 60.0,
+ "caption": "Claude + Amazon \ud83e\udd1d \nif you don\u2019t have a business to prompt Claude yet, this is for you\ud83d\udc40!\n\n#claude #onlinebusiness #everygenpartner #startabusiness",
+ "audio": "Original audio",
+ "query": "digital product link in bio",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:38:24",
+ "cut_count": 10,
+ "avg_shot_s": 5.45,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "- Imagine being unemployed when this method exists."
+  },
+  {
+   "t": "00:03",
+   "text": "- Go to Amazon and search a coloring book,"
+  },
+  {
+   "t": "00:05",
+   "text": "a planner, or a riddle book."
+  },
+  {
+   "t": "00:07",
+   "text": "Like this one right here sells for $9.99"
+  },
+  {
+   "t": "00:10",
+   "text": "and it's sold over 18,000 copies."
+  },
+  {
+   "t": "00:12",
+   "text": "Doing the math, this coloring book generated a ton of money,"
+  },
+  {
+   "t": "00:15",
+   "text": "which is why we're gonna create our very own"
+  },
+  {
+   "t": "00:17",
+   "text": "and this is how you do it."
+  },
+  {
+   "t": "00:19",
+   "text": "Go to evergen.ai and click on their MCP tab."
+  },
+  {
+   "t": "00:22",
+   "text": "It's super easy, just click Add Evergen to Claude."
+  },
+  {
+   "t": "00:25",
+   "text": "This will pop up, just make sure the link"
+  },
+  {
+   "t": "00:27",
+   "text": "is already pasted and it's named Evergen."
+  },
+  {
+   "t": "00:29",
+   "text": "Now open a new chat in Claude"
+  },
+  {
+   "t": "00:31",
+   "text": "and type in this exact prompt,"
+  },
+  {
+   "t": "00:33",
+   "text": "or just comment the word Claude and I'll send it to you."
+  },
+  {
+   "t": "00:35",
+   "text": "After just a couple minutes,"
+  },
+  {
+   "t": "00:36",
+   "text": "you have coloring pages just like these ones"
+  },
+  {
+   "t": "00:39",
+   "text": "ready to be sold and this is how you're gonna sell it."
+  },
+  {
+   "t": "00:42",
+   "text": "Go to kdp.amazon.com, create your free account"
+  },
+  {
+   "t": "00:45",
+   "text": "and upload all of your coloring pages right there."
+  },
+  {
+   "t": "00:47",
+   "text": "Then Amazon will handle all of the printing"
+  },
+  {
+   "t": "00:49",
+   "text": "and shipping worldwide for you and use it back"
+  },
+  {
+   "t": "00:52",
+   "text": "and earn 60 to 70% royalty."
+  },
+  {
+   "t": "00:55",
+   "text": "If you want a full guide explaining all of this,"
+  },
+  {
+   "t": "00:57",
+   "text": "just comment the word \"clod\" and I'll send it to you for free."
+  }
+ ],
+ "analyzed_by": "qwen",
+ "analysis": {
+  "hook_0_3s": "The video opens with the creator inside a kitchen holding a stylus and an image of 'Fuzzy Hygge,' immediately stating, 'Imagine being unemployed when this exists!!' followed by instructions to search Amazon for a coloring book.",
+  "hook_type": "mistake/negative",
+  "on_screen_text": [
+   "0.5s: \"Imagine being unemployed when this exists!!\"",
+   "1.5s: \"Claude\"",
+   "2.5s: \"amazon\", \"coloring books\"",
+   "3.4s: \"-Coloril\" (inferred from script flow)",
+   "5.0s: \"9.99 x 18,000\", \"math,\"",
+   "6.5s: \"179,820\"",
+   "8.5s: \"go to everygen.ai\" -> \"on\"",
+   "9.5s: \"Add Evergen to Claude\" (tooltip)",
+   "11.0s: \"super Claude. sure named\"",
+   "13.0s: \"+ New\", \"Claude prompt. send have\"",
+   "16.0s: \"ones\" (with book image overlay)",
+   "17.5s: \"kindle direct publishing\" -> \"kdp.amazon.com.\" (button)",
+   "20.0s: \"Join KDP\", \"self-publish easily\", \"Earn more...\"",
+   "22.0s: \"Available Balance $12,341.00\"",
+   "35.0s: \"clod\" (inferred CTA keyword)",
+   "59.0s: \"clod\" (final CTA)"
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "no, text-driven with visual pacing",
+  "audio": "both",
+  "structure": {
+   "beats": [
+    "0.0-3.4s: The Hook (FOMO about unemployment + solution setup)",
+    "3.5-16.8s: The Proof & Method Reveal (Showing a successful book + introducing the tool Evergen.ai)",
+    "16.9-21.7s: Technical Walkthrough (The prompt engineering for 3D baby animals inside Claude AI)",
+    "21.8-25.5s: Transition & Publishing Platform (Switching to KDP instructions)",
+    "25.6-59.9s: The Value Proposition (Explaining auto-print/shipping model + CTA)"
+   ]
+  },
+  "retention_devices": [
+   "Visual Proof of Wealth: Explicitly showing sales data ($18k copies, $179k earnings) to build high FOMO.",
+   "The 'Magic Trick' Element: Revealing a secret tool (Evergen.ai MCP) that solves the user's biggest problem (creating images from scratch).",
+   "Fast-Paced Editing: Using quick cuts and text overlays to match the creator's speaking speed, keeping attention on the visual flow.",
+   "Visual Anchors: Switching the camera from the kitchen (relatable setting) to the car (authority/road trip vibe) for scene transitions."
+  ],
+  "cta": {
+   "wording": "clod",
+   "second": 60,
+   "type": "comment keyword"
+  },
+  "why_it_worked": [
+   "Relatability Hook: Starts with a universal pain point (unemployment) before presenting the solution.",
+   "Clear Promise Structure: It promises to teach viewers how to create and sell books using AI, specifically targeting aspiring authors.",
+   "Low-Friction Action: The CTA 'clod' is simple, easy to type, and positioned at the end to capture high-intent users who have consumed enough value.",
+   "Specific Authority: By sharing a very specific prompt and a proprietary tool ('Evergen'), the creator establishes expertise rather than just giving generic advice."
+  ],
+  "lessons": [
+   "Leverage FOMO Hooks: Start with a dramatic statement about a universal desire (unemployment/wealth) to stop scrollers immediately.",
+   "Show, Don't Just Tell: Use screen recordings or text overlays of real data and specific tool interfaces to validate the claim visually.",
+   "Simple CTA Strategy: Avoid complex instructions in the hook; save technical steps for later. Use a simple comment word at the end to capture leads."
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "contradict",
+   "row": 4,
+   "note": "This IG reel runs ~60s and still got 326k views; it uses a proof/value-prop sequence, not a sub-20s transformation loop. Treat <20s as a default for transformation edits, not a blanket rule for proof-led reels."
+  },
+  {
+   "op": "support",
+   "row": 5,
+   "note": "Simple comment keyword 'clod' appears at ~35s and again at 60s after the value; no complex CTA. Supports the end-text keyword CTA; caption placement was not reported."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "Open with a FOMO/pain line aimed at suite stylists ('Imagine still losing bookings when this exists') over the finished site already on screen; explain the method after, never on a title card.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP-3 FOMO + proof stack: open on the finished suite-stylist site with 'Imagine still losing bookings when this exists'; at ~5s cut to an anonymized booking/earnings screen (e.g., 14 bookings or $1,200 collected); then 3 quick feature beats; end with 'Comment SITE' on screen and in caption.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

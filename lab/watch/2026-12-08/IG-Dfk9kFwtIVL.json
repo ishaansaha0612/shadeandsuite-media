@@ -1,0 +1,215 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/Dfk9kFwtIVL/",
+ "shortcode": "Dfk9kFwtIVL",
+ "creator": "@niki.aroca",
+ "posted": "2026-11-10",
+ "views": 320952,
+ "likes": 3923,
+ "comments": 2430,
+ "shares": 3839,
+ "duration_s": 30.9,
+ "caption": "\ud83d\udea8\u203c\ufe0fImmediately delete the contact us form from your website.\n\nReplace it with a simple multi step form with mostly multiple choice questions.\n#business #entrepreneur #businessowner #agency #webdesign\n\n@mattxwebb vid idea",
+ "audio": "Original audio",
+ "query": "small business website mistakes",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:43:28",
+ "cut_count": 4,
+ "avg_shot_s": 6.18,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "Please delete the contact form on your website. I'm serious. It's probably costing me clients."
+  },
+  {
+   "t": "00:03",
+   "text": "Most contact forms look something like this."
+  },
+  {
+   "t": "00:05",
+   "text": "They ask your first name, last name, email, phone number, and a bunch more other bullshit."
+  },
+  {
+   "t": "00:08",
+   "text": "And the problem is, people start filling it out, get bored, and leave."
+  },
+  {
+   "t": "00:11",
+   "text": "This is called friction. So instead, replace it with something like this."
+  },
+  {
+   "t": "00:14",
+   "text": "One simple question at a time. What do you need help with? What's your goal? What's your phone number?"
+  },
+  {
+   "t": "00:18",
+   "text": "And that's pretty much it. All the information gets sent straight to your WhatsApp so it's easy"
+  },
+  {
+   "t": "00:21",
+   "text": "to follow up immediately. Same website, same traffic, but way more people reaching out."
+  },
+  {
+   "t": "00:24",
+   "text": "I build stuff like this all the time, so if your website still has one of those old contact forms,"
+  },
+  {
+   "t": "00:28",
+   "text": "Comment below where you form and I'll send you the end."
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "Creator @niki.aroca sits at a desk with a MacBook in a gray hoodie, speaking directly to camera. A large white speech bubble reads \"delete your contact form.\" while small top text cycles through \"Delete the\", \"website.\", \"I'm serious,\", \"it's probably\", \"you clients.\" Voiceover says: \"Please delete the contact form on your website. I'm serious. It's probably costing me clients. Most contact forms look something like this.\"",
+  "hook_type": "bold claim",
+  "on_screen_text": [
+   {
+    "t": "0.5",
+    "text": "Delete the\ndelete your contact form."
+   },
+   {
+    "t": "1.5",
+    "text": "website.\ndelete your contact form."
+   },
+   {
+    "t": "2.0",
+    "text": "I'm serious,\ndelete your contact form."
+   },
+   {
+    "t": "2.5",
+    "text": "it's probably\ndelete your contact form."
+   },
+   {
+    "t": "3.0",
+    "text": "you clients.\ndelete your contact form."
+   },
+   {
+    "t": "5.0",
+    "text": "like this."
+   },
+   {
+    "t": "9.0",
+    "text": "So instead,\nfriction.\nevery extra field is a reason to leave."
+   },
+   {
+    "t": "15.0",
+    "text": "One simple\nWhat do you need help with?"
+   },
+   {
+    "t": "17.0",
+    "text": "What's\nWhat's your main goal?"
+   },
+   {
+    "t": "19.0",
+    "text": "much it.\nThanks, John Doe."
+   },
+   {
+    "t": "21.0",
+    "text": "WhatsApp\nNew request"
+   },
+   {
+    "t": "23.0",
+    "text": "website,\n+0%\nmore people reaching out"
+   },
+   {
+    "t": "27.0",
+    "text": "comment\nFORM"
+   },
+   {
+    "t": "29.0",
+    "text": "the DM.\nFORM"
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "yes + style: direct-to-camera talking head, energetic and conversational, creator voice",
+  "audio": "voiceover",
+  "structure": [
+   {
+    "t": "0-3s",
+    "beat": "Hook: bold claim to delete contact form because it costs clients"
+   },
+   {
+    "t": "3-11s",
+    "beat": "Problem: shows generic multi-field contact form, explains friction and drop-off"
+   },
+   {
+    "t": "11-13s",
+    "beat": "Transition: \"So instead\" pivot to solution"
+   },
+   {
+    "t": "13-21s",
+    "beat": "Solution: mobile multi-step form demo (one question at a time) sending to WhatsApp"
+   },
+   {
+    "t": "21-24s",
+    "beat": "Benefit: same traffic, more leads; +0% more people reaching out"
+   },
+   {
+    "t": "24-31s",
+    "beat": "CTA: comment keyword to receive template via DM"
+   }
+  ],
+  "retention_devices": [
+   "Direct address and eye contact throughout",
+   "Rapid scene cuts at 3.33s, 13.23s, 13.3s, 17.37s",
+   "Text overlays synchronized word-for-word with voiceover",
+   "UI mockups / screen recordings of bad vs good forms",
+   "Before-after visual contrast (long form vs one-question-at-a-time)",
+   "Speech bubbles emphasizing key phrases",
+   "Physical prop: fanned-out form cards at end",
+   "Open-loop CTA (comment for DM delivery)"
+  ],
+  "cta": {
+   "wording": "Comment below where you form and I'll send you the end.",
+   "second": 28,
+   "type": "comment keyword"
+  },
+  "why_it_worked": [
+   "Contrarian hook attacks a universal website feature (contact forms), creating immediate agreement or disagreement",
+   "Problem is specific and relatable: bored users abandon long forms, costing the business clients",
+   "Solution is visual and tangible: viewers see exactly what the multi-step form and WhatsApp integration look like",
+   "Low-effort CTA (single-word comment) drives high comment volume (2,430 comments)",
+   "High share count (3,839) indicates save-worthy tactical advice",
+   "Original audio + talking-head format builds creator trust and authority",
+   "Fast pacing with cuts every ~3-4 seconds matches short-form retention patterns",
+   "Clear before/after and measurable benefit (+0% more reach) makes the advice feel proven"
+  ],
+  "lessons": [
+   "Hook with a contrarian claim: \"Delete your online booking form \u2014 it's costing you chair rentals.\"",
+   "Show a clunky salon contact form vs a 3-step quiz: What service? What date? What's your number?",
+   "Use one question per screen to reduce mobile drop-off for busy clients",
+   "Route submissions to WhatsApp or DM so stylists can follow up immediately (speed-to-lead)",
+   "CTA: \"Comment BOOK and I'll DM you the form template\" \u2014 comment keyword drives algorithmic reach",
+   "Keep cuts under 4 seconds; place scene changes around 3s, 13s, and 17s",
+   "Faceless option: film over-the-shoulder of a stylist or use voiceover with screen capture",
+   "Caption restates the hook with emojis + niche hashtags (#hairstylist #salonowner #website)",
+   "Frame benefit as same traffic, more booked appointments",
+   "Use a bold percentage graphic (e.g., \"+0%\") to make the upside feel measurable"
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 5,
+   "note": "On-screen 'comment FORM' at 27s plus spoken keyword drove 2,430 comments; a single-word comment keyword tied to DM delivery is confirmed as the customer-capture mechanism (the reel's own CTA text was 'comment ... and I'll send you ...')."
+  },
+  {
+   "op": "contradict",
+   "row": 6,
+   "note": "This 31s reel hit 320,952 views with scene cuts roughly every 3-4s (3.3s, 13.2s, 17.4s), not every ~1s; 1s cutting is not required and may hurt a talking-head/demo reel's clarity."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "Open on a screen recording of a clunky multi-field salon contact form while bold text commands 'Delete your contact form' and the VO says it is 'probably costing you clients'; hold the contrarian claim ~3s, then reveal the fix. The claim can work without a money value or niche name in the hook.",
+   "platform": "both"
+  },
+  {
+   "op": "add_rule",
+   "section": "CTA & funnel",
+   "rule": "Replace the contact form with a one-question-per-screen booking quiz (What service? What date? Your number?) and show it routing to WhatsApp/DM so the stylist can reply fast; frame the payoff as same traffic, more booked appointments, then end on 'Comment FORM'.",
+   "platform": "both"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,122 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DfgYToMo3Cw/",
+ "shortcode": "DfgYToMo3Cw",
+ "creator": "@led.drawing.board",
+ "posted": "2026-11-09",
+ "views": 2763933,
+ "likes": 19483,
+ "comments": 305,
+ "shares": 6828,
+ "duration_s": 26.1,
+ "caption": "Turn ordinary drawings into glowing magic! \ud83c\udf08\u2728\ud83c\udfa8\n\n\ud83c\udf81 Perfect gift for kids!\n\n\ud83d\uded2 Shop now \u2014 Link in bio \ud83d\udd17\n\n#LEDDrawingBoard #GiftIdeas #GlowArt #KidsGifts #viralfinds",
+ "audio": "Original audio",
+ "query": "digital product link in bio",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:31:11",
+ "cut_count": 4,
+ "avg_shot_s": 5.22,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "\u266a Oh, oh, oh, oh \u266a"
+  },
+  {
+   "t": "00:03",
+   "text": "- Are you kidding me?"
+  },
+  {
+   "t": "00:04",
+   "text": "\u266a Rockin' around, Christmas tree at the Christmas party hop \u266a"
+  },
+  {
+   "t": "00:13",
+   "text": "\u266a Missed or hung way, you can't see \u266a"
+  },
+  {
+   "t": "00:15",
+   "text": "\u266a And we got the butcher, let's just start \u266a"
+  },
+  {
+   "t": "00:19",
+   "text": "\u266a Rockin' around, Christmas tree at the Christmas tree \u266a"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A boy lies on a hardwood floor drawing a neon-colored house with markers while Christmas music plays. At 0:03, a woman enters the frame, sees the drawing, and exclaims \"Are you kidding me?\" while covering her face in distress.",
+  "hook_type": "mistake/negative",
+  "on_screen_text": [
+   {
+    "t": 0,
+    "text": "The Problem \ud83d\ude35\ud83e\udd22"
+   },
+   {
+    "t": 7,
+    "text": "VS..."
+   },
+   {
+    "t": 11,
+    "text": "Solution \ud83e\udd29\ud83c\udf81"
+   },
+   {
+    "t": 15,
+    "text": "Link in Bio"
+   }
+  ],
+  "face_on_camera": "no",
+  "voiceover": "no",
+  "audio": "music",
+  "structure": [
+   {
+    "t": "0-6.07s",
+    "beat": "Problem setup: kid draws on floor; mom walks in, says \"Are you kidding me?\", facepalms"
+   },
+   {
+    "t": "6.07-9.8s",
+    "beat": "Product contrast: \"VS...\" text over unboxing the LED drawing board"
+   },
+   {
+    "t": "9.8-15.87s",
+    "beat": "Solution revealed: kid draws on glowing board; mom watches happily from sofa"
+   },
+   {
+    "t": "15.87-25.9s",
+    "beat": "Demo loop: \"Link in Bio\" on the board, erase/wipe/repeat, product close-ups"
+   }
+  ],
+  "retention_devices": "Problem/solution before-after contrast; satisfying neon glow effect; draw-erase-redraw loop; fast scene cuts aligned with music; text labels \"The Problem\", \"VS...\", \"Solution\"; holiday gift framing; CTA written directly on the product",
+  "cta": {
+   "wording": "Shop now \u2014 Link in bio",
+   "second": 15,
+   "type": "link in bio"
+  },
+  "why_it_worked": "Instantly relatable parenting pain point (kids ruining floors with markers) creates emotional hook; the transformation from dull marker on wood to glowing neon art is visually satisfying and scroll-stopping; the loopable draw-wipe-redraw mechanic encourages rewatches; \"Link in Bio\" is written on the board itself, blending CTA into the product demo; gift hashtags (#GiftIdeas, #KidsGifts) tap holiday purchase intent.",
+  "lessons": "Open with a relatable stylist pain point (e.g., losing bookings to Instagram DMs, outdated website) instead of product features; use before-after splits showing messy manual booking vs a clean website; label beats with on-screen text like \"The Problem\" and \"Solution\" for instant comprehension; keep cuts under 3 seconds with satisfying screen interactions; put the CTA directly in the visual frame (e.g., \"Link in Bio\" on the website hero section); no face required\u2014use hands, screen recordings, and split screens; pair with niche-relevant audio; end with a specific CTA like \"DM \"WEBSITE\"\" or \"Link in bio\" rather than a vague ask."
+ },
+ "recipe_ops": [
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "Counterexample: this 2.7M-view IG reel opens on the problem ('The Problem' text, kid marking the floor), not the finished result; the reveal lands around 6s. A strong visual pain point can carry the hook without result-first."
+  },
+  {
+   "op": "contradict",
+   "row": 4,
+   "note": "Counterexample: the reel runs 25.9s, over the 20s cap, and still loops via draw-wipe-redraw. Loopability can come from a repeatable demo, not only short duration."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "Open on the stylist's most visual pain point (messy DIY site, DM booking chaos, broken mobile page) with 'The Problem' text; then use 'VS...' and 'Solution' labels as you reveal the clean sample site, so the contrast reads without sound.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_rule",
+   "section": "CTA & funnel",
+   "rule": "Put the CTA inside the website UI at the reveal ('Comment SITE' on the hero or 'Link in bio' on the booking button) and hold it through the demo loop, not only as end text.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

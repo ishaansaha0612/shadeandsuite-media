@@ -1,0 +1,103 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgAsXZ1hXlf/",
+ "shortcode": "DgAsXZ1hXlf",
+ "creator": "@socialwithcass",
+ "posted": "2026-11-21",
+ "views": 270790,
+ "likes": 4979,
+ "comments": 129,
+ "shares": 5102,
+ "duration_s": 10.1,
+ "caption": "Ep. 4: what I'd create for a hair salon's instagram. \u2702\ufe0f\n\nsalon owners, wanna see what I'd do with your feed? \ud83d\udc40",
+ "audio": "DANCE... (Edit) - Slayyyter",
+ "query": "Instagram for hairstylists",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:24:12",
+ "cut_count": 2,
+ "avg_shot_s": 3.37,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "(upbeat music)"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A woman with dark hair and glasses types on a silver laptop at a marble countertop. Cream serif text overlay reads \"if i handled your hair salon's instagram... ep.04\". Upbeat instrumental music plays.",
+  "hook_type": "POV",
+  "on_screen_text": [
+   {
+    "timestamp": "0.0-2.5",
+    "text": "if i handled your hair salon's instagram...\nep.04"
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": {
+   "present": "no",
+   "style": "none"
+  },
+  "audio": "music",
+  "structure": [
+   {
+    "start": 0,
+    "end": 2.3,
+    "beat": "Hook: creator at laptop with overlay text posing a hypothetical scenario for salon owners"
+   },
+   {
+    "start": 2.3,
+    "end": 9.9,
+    "beat": "Reveal: screen-recorded Instagram profile transforms from blank template to polished @thehairroom.austin with content pillars and 10.3K followers"
+   },
+   {
+    "start": 9.9,
+    "end": 9.936,
+    "beat": "Black screen / loop point"
+   }
+  ],
+  "retention_devices": [
+   "Before-after visual transformation (empty grid \u2192 full profile)",
+   "Specific niche framing (hair salon)",
+   "Episode branding (\"ep.04\") implying a series",
+   "Fast cut at 2.3s from creator to screen recording",
+   "Follower-count jump from 0 to 10.3K as social proof"
+  ],
+  "cta": {
+   "wording": null,
+   "second": null,
+   "type": "none"
+  },
+  "why_it_worked": "The hook immediately frames a desirable outcome for a specific audience (salon owners) without asking anything upfront. The visual transformation from blank template to a high-follower profile creates curiosity and proof without needing a voiceover. The music sustains energy through the reveal, and the episode format signals repeatable value, encouraging saves and shares from service providers.",
+  "lessons": [
+   "For faceless website-selling reels to stylists, open with \"If I built your [suite/salon] website...\" overlay text",
+   "Show a before-after: blank website template \u2192 booked-out stylist site with portfolio, pricing, and booking flow",
+   "Keep on-screen text minimal and legible; let the screen recording carry the story",
+   "Use trending upbeat audio to hold retention through the reveal",
+   "End on a polished result screenshot to trigger saves and DMs from stylists"
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "This 270K-view IG reel opens on a creator at a laptop with text overlay ('if i handled your hair salon's instagram... ep.04'); the finished result does not appear until 2.3s. Result-first is not required for a strong IG hook."
+  },
+  {
+   "op": "support",
+   "row": 3,
+   "note": "Hook text names the niche ('hair salon'), matching the niche-name hook pattern; the reel reached 270K views."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "For faceless site-selling reels, open with a POV hypothetical plus episode tag ('if I built your suite stylist's website... ep.01') over laptop/stylist b-roll or plain text, then cut to the site build at ~2s.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP-3 POV episode: hook 'if I built your suite stylist's website... ep.01' over b-roll; at ~2s cut to a screen recording of a blank template becoming a finished suite-stylist site with visible proof (booked-out calendar, 10K+ social count, or 10+ bookings); music only; end on the polished result; test with and without 'Comment SITE'.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

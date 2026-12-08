@@ -1,0 +1,93 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgVciUTOJMh/",
+ "shortcode": "DgVciUTOJMh",
+ "creator": "@shannonmckinstrie",
+ "posted": "2026-11-29",
+ "views": 188769,
+ "likes": 1723,
+ "comments": 164,
+ "shares": 389,
+ "duration_s": 6.4,
+ "caption": "DOWN HERE \ud83d\udc47\n\nI JUST got a DM from someone who got over 30,000 followers from one of these hooks with video that was already in her phone.\n\nSo yeah\u2026 don\u2019t overcomplicate it \ud83e\udef6\n\nAnd yes, if the video complements the text on screen, even better! But it can literally be you walking, drinking coffee, working at your desk, etc.\n\nBut first, remember: Instagram is all about CONNECTION.\n\nWhen filling in these blanks, use specific identities, desires and little details from your ideal follower\u2019s life so they immediately see themselves in your content.\n\nReady?? LET\u2019S DO THIS\u2026\n\n\u2022 Patiently waiting for all the ____ [describe your ideal followers. Ex: 2027 brides/corporate millennials/new golfers] who ____ [be specific about what they\u2019re looking for or struggling with] to find my page.\n\n\u2022 POV: You\u2019re ____ [ex: a mom to a picky toddler/an overstimulated mom] who doesn\u2019t ____ [ex: have the patience for cooking/have time for hobbies] but wants ____ [ex: to make dinners her toddler will actually eat/to spend her evenings doing something other than doomscrolling] and you find my page.\n\n\u2022 Dear Algorithm\u2026 please send us all the ____ [their identity. Ex: parents in DC] who want ____ [ex: somewhere to take their kids when it\u2019s too cold to play outside] so we can show them ____ [ex: their new favorite indoor spot this winter].\n\n\u2022 I\u2019m not saying we should ____ [ex: skip work] and ____ [insert activity. Ex: grab sugar cookie lattes and go thrifting for things we don\u2019t need] but I\u2019m not NOT saying that\u2026",
+ "audio": "Pennies From Heaven (Remastered 1999) [feat. Sam Butera And The Witnesses] - Louis Prima & Keely Smith",
+ "query": "text on screen storytelling",
+ "lane": "B",
+ "studied_at": "2026-12-08T02:57:51",
+ "cut_count": 0,
+ "avg_shot_s": 6.4,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "\u266a And every time it rains, it rains \u266a"
+  },
+  {
+   "t": "00:03",
+   "text": "\u266a And there's room for heaven \u266a"
+  },
+  {
+   "t": "00:05",
+   "text": "\u266a Show me, doo-doo-doo \u266a"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "Seen: A woman in glasses and a light blue shirt sits on a tufted bedroom bench holding a selfie stick, looking at her phone. On-screen text overlays the scene. Heard: Louis Prima & Keely Smith's \"Pennies From Heaven\" plays with the lyric \"And every time it rains, it rains.\"",
+  "hook_type": "mistake/negative",
+  "on_screen_text": [
+   {
+    "t": 0,
+    "text": "Instead of scrolling 45 minutes for a content idea, do this...\ngrab a video from your camera roll, pair it with this trending audio, trim it to 6 seconds, and add one of my favorite viral hooks below.\n\nThat's your next Reel."
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "no (music only)",
+  "audio": "music",
+  "structure": [
+   {
+    "t": "0.0-6.3",
+    "beat": "One continuous static shot of the creator on a bedroom bench; identical text overlay remains on screen for the full duration while trending audio plays with no cuts or scene changes."
+   }
+  ],
+  "retention_devices": [
+   "Text overlay gives immediate, specific value (6-second content hack)",
+   "Names a relatable pain point (scrolling 45 minutes for ideas)",
+   "Low-friction instruction (use existing camera roll footage)",
+   "Trending audio boosts algorithmic reach",
+   "Ultra-short 6-second length encourages re-watches and loops",
+   "Caption fill-in-the-blank templates drive comment engagement and saves"
+  ],
+  "cta": {
+   "wording": "DOWN HERE \ud83d\udc47 ... fill in the blanks (hooks) in the comments",
+   "second": "caption/post-video",
+   "type": "comment keyword"
+  },
+  "why_it_worked": "It removes every barrier to action: no new filming needed, just repurpose a 6-second clip from your camera roll. The text stays on screen long enough to read and save, the trending audio carries discovery, and the caption's Mad Libs-style hooks make commenting effortless, driving high saves and shares from creators who feel seen.",
+  "lessons": "For a faceless reel selling websites to suite hair stylists: open with text that calls out the mistake (e.g., \"Stop scrolling for website inspiration\u2014do this\"). Use aesthetic faceless B-roll of a salon suite, stylist hands, or a laptop showing a clean website template instead of a person. Pair with trending audio. Keep it under 7 seconds so it loops cleanly. End with a comment-keyword CTA like \"Comment SITE for a free suite website checklist.\" Use fill-in-the-blank hooks in the caption written specifically for stylists (e.g., \"Patiently waiting for all the suite stylists who struggle with fully booked columns to find my page\")."
+ },
+ "recipe_ops": [
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "This 188k IG reel opens on a talking-head mistake hook with persistent text, not the finished result; result-first is not required for every hook."
+  },
+  {
+   "op": "contradict",
+   "row": 7,
+   "note": "This 188k IG tutorial is music-only with no VO; on-screen text carried the steps, so a calm voiceover is not required for tutorial-style reels."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "Use a mistake/negative hook that names the niche and a specific time or money cost plus a low-friction fix, e.g. 'Instead of scrolling 45 minutes for suite website inspiration, do this...' over faceless salon-suite or laptop B-roll.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_rule",
+   "section": "CTA & funnel",
+   "rule": "Pair 'Comment SITE' with a stylist-specific fill-in-the-blank caption hook (e.g. 'Patiently waiting for all the suite stylists who struggle with fully booked columns to find my page') and point readers to the comments.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

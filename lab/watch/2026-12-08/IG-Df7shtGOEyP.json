@@ -1,0 +1,236 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/Df7shtGOEyP/",
+ "shortcode": "Df7shtGOEyP",
+ "creator": "@mercythaddeus_",
+ "posted": "2026-11-19",
+ "views": 696754,
+ "likes": 21274,
+ "comments": 17692,
+ "shares": 6516,
+ "duration_s": 38.3,
+ "caption": "Claude can edit your videos now. You just type the code.\n\n/dead-space cuts every pause\n/captions adds captions that pop on every word\n/animations adds on-screen animations to key moments\n/zoom adds punchy zooms\n/color-grade gives you a cinematic look\n/text-behind puts a huge word behind your head\n/tier-list drops each thing you rank into its row\n\nComment EDITOR and I\u2019ll send you the guide.",
+ "audio": "Artificial Intelligence - Melodality",
+ "query": "text on screen storytelling",
+ "lane": "B",
+ "studied_at": "2026-12-08T02:52:50",
+ "cut_count": 1,
+ "avg_shot_s": 19.15,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "If you go to Cloud, or put a video you want to edit and type / dead space."
+  },
+  {
+   "t": "00:03",
+   "text": "Cloud is going to cut out every dead space and remove every repetition from your video."
+  },
+  {
+   "t": "00:07",
+   "text": "If you type / captions, Cloud is going to add clean captions that pop on every word."
+  },
+  {
+   "t": "00:11",
+   "text": "If you type / animations, you're going to get on screen animations to every key moment in your video."
+  },
+  {
+   "t": "00:16",
+   "text": "If you type / zoom, Cloud is going to add in those punchy zooms into your video so that it never feels slow."
+  },
+  {
+   "t": "00:22",
+   "text": "If you type / color grid, Cloud is going to make your footage look like it was shot on a cinematic camera."
+  },
+  {
+   "t": "00:27",
+   "text": "And if you type / text behind, you're going to get this huge word behind your head on every key moment in your video."
+  },
+  {
+   "t": "00:33",
+   "text": "If you comment the word editor, I'm going to send you a full guide with 30 more commands plus help to actually set it up."
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A woman in a pink dress holds an SD card while the text overlay reads 'How to edit videos with Claude'. An Instagram DM upload interface shows 'How to Edit Videos with Claude AI.mp4' uploading. She says: 'If you go to Cloud, or put a video you want to edit and type / dead space.'",
+  "hook_type": "bold claim",
+  "on_screen_text": [
+   {
+    "t": 0.0,
+    "text": "How to edit videos with Claude"
+   },
+   {
+    "t": 1.5,
+    "text": "upload a video"
+   },
+   {
+    "t": 2.0,
+    "text": "you want to"
+   },
+   {
+    "t": 2.5,
+    "text": "edit and type"
+   },
+   {
+    "t": 3.0,
+    "text": "/dead-space | slash dead space"
+   },
+   {
+    "t": 5.0,
+    "text": "/dead-space every dead space repetition from your 1.7s of silence removed"
+   },
+   {
+    "t": 7.0,
+    "text": "/captions Clean captions, every word slash captions"
+   },
+   {
+    "t": 9.0,
+    "text": "/captions Clean captions, every word captions that pop"
+   },
+   {
+    "t": 11.0,
+    "text": "/animations slash animations animations to every"
+   },
+   {
+    "t": 13.0,
+    "text": "/animations on-screen motion"
+   },
+   {
+    "t": 15.0,
+    "text": "/zoom 120% to add in"
+   },
+   {
+    "t": 17.0,
+    "text": "/zoom 138%"
+   },
+   {
+    "t": 19.0,
+    "text": "/color-grade BEFORE slash color grade"
+   },
+   {
+    "t": 21.0,
+    "text": "/color-grade AFTER footage look like camera"
+   },
+   {
+    "t": 23.0,
+    "text": "/text-behind Claude head on every"
+   },
+   {
+    "t": 25.0,
+    "text": "If you comment Comment EDITOR"
+   },
+   {
+    "t": 27.0,
+    "text": "send you a Comment EDITOR"
+   },
+   {
+    "t": 29.0,
+    "text": "plus how to Comment EDITOR"
+   },
+   {
+    "t": 31.0,
+    "text": "actually set it Comment EDITOR"
+   },
+   {
+    "t": 33.0,
+    "text": "Comment EDITOR"
+   },
+   {
+    "t": 35.0,
+    "text": "Comment EDITOR"
+   },
+   {
+    "t": 37.0,
+    "text": "Comment EDITOR"
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "yes - female, energetic, instructional, fast-paced, clear",
+  "audio": "both",
+  "structure": [
+   {
+    "t": "0-3s",
+    "beat": "Hook: 'How to edit videos with Claude' overlay + SD card prop + first command (/dead-space)"
+   },
+   {
+    "t": "3-7s",
+    "beat": "/dead-space demo: removes silence and repetition, timeline UI shown"
+   },
+   {
+    "t": "7-11s",
+    "beat": "/captions demo: clean pop-on word captions"
+   },
+   {
+    "t": "11-16s",
+    "beat": "/animations demo: on-screen motion to key moments"
+   },
+   {
+    "t": "16-22s",
+    "beat": "/zoom demo: punchy 120% and 138% zooms so video never feels slow"
+   },
+   {
+    "t": "22-27s",
+    "beat": "/color-grade before/after: cinematic camera look"
+   },
+   {
+    "t": "27-33s",
+    "beat": "/text-behind demo: huge 'Claude' behind head on key moments"
+   },
+   {
+    "t": "33-38s",
+    "beat": "CTA: comment 'EDITOR' for full guide with 30 more commands + setup help"
+   }
+  ],
+  "retention_devices": [
+   "New command overlay every ~4 seconds creates pattern interrupts",
+   "On-screen captions pop word-by-word in sync with voiceover",
+   "Screen-recorded software UI proves the tool works (upload bar, timeline, before/after)",
+   "Face on camera with expressive hand gestures holding an SD card",
+   "Big text-behind-head effect at 27s as a visual payoff",
+   "Fast jump cuts matching the rapid-fire transcript pace",
+   "Comment-bait CTA with high-value lead magnet (30 commands + setup help)"
+  ],
+  "cta": {
+   "wording": "Comment EDITOR / 'If you comment the word editor, I'm going to send you a full guide with 30 more commands plus help to actually set it up.'",
+   "second": 33,
+   "type": "comment keyword"
+  },
+  "why_it_worked": "Utility-first hook promises an immediate, tangible result (editing with Claude via text commands). Each beat visually demonstrates the feature being described, so viewers see proof rather than just hearing claims. The rapid-fire format prevents scroll-away, the comment keyword CTA drives high engagement (17.7k comments), and the lead magnet (full guide + setup help) converts viewers into leads. Trending audio and face-on-camera trust build watch time.",
+  "lessons": [
+   "Structure the reel as a '/command' feature list (e.g., /book, /menu, /gallery, /reviews) so each website benefit is scannable and memorable.",
+   "Show screen recordings of the website builder or client dashboard as proof; don't just talk about the service.",
+   "Use a before/after transformation (messy DIY site vs. polished suite website) to prove value in seconds.",
+   "Pop captions on every word to stop scroll and support sound-off viewing.",
+   "End with a single comment-keyword CTA (e.g., 'SITE') offering a lead magnet like a free website audit or suite template.",
+   "Use bold text-behind-head or large overlays for key outcomes like 'Booked Out' or '$2k/month'.",
+   "Keep each feature beat under 5 seconds with a pattern interrupt (zoom, color change, new overlay) every 3-4 seconds.",
+   "If faceless, pair voiceover with hands holding a phone/laptop plus screen recordings to maintain human connection.",
+   "Use trending but unobtrusive audio so the instructional voiceover stays clear.",
+   "Bookend the reel with the same hook text and CTA text for algorithmic and viewer retention."
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 5,
+   "note": "696k IG reel ends with one comment-keyword CTA ('Comment EDITOR') on screen from 33s and in the caption, offering a full guide + setup help; it generated 17.7k comments. Confirms keyword CTA plus lead magnet."
+  },
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "696k IG tutorial opens on a presenter holding an SD card with text 'How to edit videos with Claude', not the finished result. A bold-claim prop hook worked, so result-first is not mandatory for feature-list reels."
+  },
+  {
+   "op": "add_rule",
+   "section": "Structure & pacing",
+   "rule": "Feature-list reels can run 30-40s if every 3-4s beat shows a new named website feature (/prices, /photos, /book, /reviews) with screen-recorded proof, word-pop captions, and a pattern interrupt; bookend the same hook and CTA text.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP-3 Command-list suite-site build: faceless hands + screen recording; hook 'How to build a suite stylist site with Claude'; beats /prices, /photos, /book, /reviews, /colors at 3-4s each; one DIY-link-in-bio -> polished suite-site before/after; end on-screen and caption 'Comment SITE' for a free suite-site template.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

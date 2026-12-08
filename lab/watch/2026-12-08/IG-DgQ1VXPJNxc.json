@@ -1,0 +1,117 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgQ1VXPJNxc/",
+ "shortcode": "DgQ1VXPJNxc",
+ "creator": "@jack.marketing",
+ "posted": "2026-11-27",
+ "views": 100032,
+ "likes": 2294,
+ "comments": 1839,
+ "shares": 2168,
+ "duration_s": 17.3,
+ "caption": "Ep. 10: what I\u2019d create for a lash studio\u2019s instagram. \u2728\n\ncomment PAGE and I\u2019ll send you the free guide: \n\nwhich business should I do next? \ud83d\udc47\n\n#lashtech #lashstudio #instagramtips #socialmediamarketing #claudeai",
+ "audio": "DANCE... (Edit) - Slayyyter",
+ "query": "Instagram for hairstylists",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:28:10",
+ "cut_count": 4,
+ "avg_shot_s": 3.46,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "(upbeat music)"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A young man in a black quarter-zip sweater sits before a laptop, looking at the camera with a deadpan expression, then puts on black-rimmed glasses around 2.5s. Overlay text reads: \"if i handled your lash studio's instagram... ep. 10\". Upbeat dance music plays; no spoken words.",
+  "hook_type": "direct callout",
+  "on_screen_text": [
+   {
+    "t": "0.0-3.0s",
+    "text": "if i handled your lash studio's instagram... ep. 10"
+   },
+   {
+    "t": "15.0-17.0s",
+    "text": "want to see what your page should look like? comment PAGE & i'll send you my free claude + searchtok guide"
+   },
+   {
+    "t": "15.0-17.0s",
+    "text": "how i actually made it: claude + searchtok"
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "no, music only",
+  "audio": "music",
+  "structure": [
+   {
+    "t": "0.0-3.3s",
+    "beat": "Hook: creator on camera with niche callout text, puts on glasses as a pattern interrupt"
+   },
+   {
+    "t": "3.3-11.37s",
+    "beat": "Reveal: blank Instagram profile (@hollislash.dallas, 0 posts, 0 followers) appears"
+   },
+   {
+    "t": "11.37-12.27s",
+    "beat": "Growth proof: profile jumps to 6 posts, 6,503 followers, 118 following, content grid with lash before/afters"
+   },
+   {
+    "t": "12.27-14.07s",
+    "beat": "Further growth: 9 posts, 10.4K followers, 194 following"
+   },
+   {
+    "t": "14.07-17.18s",
+    "beat": "CTA + tool reveal: comment PAGE for free guide; \"how i actually made it: claude + searchtok\" with searchtok video results"
+   }
+  ],
+  "retention_devices": [
+   "direct niche callout in hook",
+   "glasses put-on gesture at ~2.5s as pattern interrupt",
+   "visual before/after transformation (0 \u2192 10.4K followers)",
+   "fast scene cuts at 3.3s, 11.37s, 12.27s, 14.07s",
+   "trending audio (Slayyyter \"DANCE... (Edit)\")",
+   "comment-bait CTA triggering DM automation",
+   "numbered episode format (Ep. 10) implying a proven series"
+  ],
+  "cta": {
+   "wording": "comment PAGE and I'll send you the free guide",
+   "second": 15,
+   "type": "comment keyword"
+  },
+  "why_it_worked": "It speaks directly to a specific niche (lash studio owners), shows a tangible transformation from zero to 10.4K followers, uses a low-friction comment-keyword CTA that drives comments and DMs, rides trending audio, and packages the offer as a free guide from a proven series (Ep. 10). High shares (2,168) and comments (1,839) relative to likes (2,294) indicate strong save/share value.",
+  "lessons": [
+   "Hook with a direct callout to the niche: \"if I built your suite hair salon's website...\"",
+   "Show a before/after transformation relevant to stylists: blank site \u2192 booking-ready stylist website with before/after hair gallery",
+   "Use a comment-keyword CTA (e.g., \"comment SITE\") to trigger a free website guide via DM automation",
+   "Keep reels under 17 seconds with fast cuts every 1-2 seconds",
+   "Use trending audio to boost Instagram Reels reach",
+   "Number the episode (Ep. 10) to signal a proven, repeatable system",
+   "Lead with results stylists care about: more bookings, not just a pretty website",
+   "For faceless reels: use screen recordings of website builds with text overlays instead of on-camera talent"
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 3,
+   "note": "100k-view IG reel puts the niche name in the 0-3s overlay ('your lash studio's instagram... ep. 10'), not a money value. Supports the niche-name half; raise to evidence_count 3 / confidence med."
+  },
+  {
+   "op": "support",
+   "row": 4,
+   "note": "Clear visible transformation in 17.2s: blank profile -> 6.5K -> 10.4K followers, one growth beat per hard cut. Supports short before/after transformation; raise to evidence_count 3 / confidence med."
+  },
+  {
+   "op": "support",
+   "row": 5,
+   "note": "Final 2s overlay says 'comment PAGE & i'll send you my free claude + searchtok guide'; 1,839 comments vs 2,294 likes. Supports comment-keyword CTA; caption not captured, so partial on the 'both' clause. Raise to evidence_count 4 / confidence high."
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP: Direct niche callout + zero-to-result website. 0-3s: blank site with overlay 'if I handled your suite hair salon's website... Ep. 1'; 3s hard cut to booking-ready site; 3-11s: three shots (before/after hair gallery, price list, Book button); 11-14s: booking/IG proof; 15-17s: end text + caption 'comment SITE for the free website guide'.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

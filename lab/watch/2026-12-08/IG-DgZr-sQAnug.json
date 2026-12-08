@@ -1,0 +1,284 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgZr-sQAnug/",
+ "shortcode": "DgZr-sQAnug",
+ "creator": "@yuki.doesugc",
+ "posted": "2026-12-01",
+ "views": 568096,
+ "likes": 8216,
+ "comments": 12715,
+ "shares": 2571,
+ "duration_s": 45.1,
+ "caption": "The 1% who watch this are gonna be successful \ud83d\udd25.\n\n#ugccreators #sidehustleforbeginners #launchpointpartner #contentcreationtips #ugccommunity",
+ "audio": "Original audio",
+ "query": "digital product link in bio",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:33:39",
+ "cut_count": 11,
+ "avg_shot_s": 3.76,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "I'm 19 years old, I'm a full-time college student and I make around $90 an hour from"
+  },
+  {
+   "t": "00:04",
+   "text": "the comfort of my home."
+  },
+  {
+   "t": "00:05",
+   "text": "No, it's not Amazon FBA, it's not even drop shipping and I'm not trying to sell you a"
+  },
+  {
+   "t": "00:08",
+   "text": "course."
+  },
+  {
+   "t": "00:09",
+   "text": "But you do need an iPhone and about an hour a day, so let me put you into the best and"
+  },
+  {
+   "t": "00:12",
+   "text": "easier side hustle in 2026 called UGC."
+  },
+  {
+   "t": "00:15",
+   "text": "And if you do this right, you're going to get payouts just like this."
+  },
+  {
+   "t": "00:17",
+   "text": "So make sure to save this video so it does not get lost in your timeline."
+  },
+  {
+   "t": "00:20",
+   "text": "First go to the app store and download this app called Knowledge Point."
+  },
+  {
+   "t": "00:23",
+   "text": "Once you see that you're going to see dozens of brands that are dying to pay you to make"
+  },
+  {
+   "t": "00:25",
+   "text": "20 to 40 second videos for them."
+  },
+  {
+   "t": "00:27",
+   "text": "Make two to three of these deals head over to Claude and then type in this product."
+  },
+  {
+   "t": "00:30",
+   "text": "Claude is going to generate you vial scripts that you can then use and submit to these"
+  },
+  {
+   "t": "00:33",
+   "text": "deals."
+  },
+  {
+   "t": "00:34",
+   "text": "Once you submit these videos and see how they do, you're going to get paid out hundreds"
+  },
+  {
+   "t": "00:37",
+   "text": "to thousands of dollars at a time."
+  },
+  {
+   "t": "00:38",
+   "text": "There is no reason you shouldn't be making five figures in 2026 when this app exists."
+  },
+  {
+   "t": "00:42",
+   "text": "So if you want the link, just comment the word \"launch\" and I'll send it to you."
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A 19-year-old female creator speaks directly to camera holding a white iPhone, with persistent green text overlay reading 'You're gonna make $90/hour (EASY METHOD)'. She says: 'I'm 19 years old, I'm a full-time college student and I make around $90 an hour from'",
+  "hook_type": "bold claim",
+  "on_screen_text": [
+   {
+    "t": "0-13s",
+    "text": "You're gonna make $90/hour (EASY METHOD)"
+   },
+   {
+    "t": "15s",
+    "text": "called UGC"
+   },
+   {
+    "t": "17s",
+    "text": "just like this"
+   },
+   {
+    "t": "19s",
+    "text": "so it doesn't"
+   },
+   {
+    "t": "21s",
+    "text": "the App Store"
+   },
+   {
+    "t": "23s",
+    "text": "Once you"
+   },
+   {
+    "t": "27s",
+    "text": "second videos for them"
+   },
+   {
+    "t": "29s",
+    "text": "head over"
+   },
+   {
+    "t": "31s",
+    "text": "Claude is gonna"
+   },
+   {
+    "t": "33s",
+    "text": "use and submit"
+   },
+   {
+    "t": "35s",
+    "text": "these videos"
+   },
+   {
+    "t": "37s",
+    "text": "get paid out"
+   },
+   {
+    "t": "39s",
+    "text": "There is no"
+   },
+   {
+    "t": "41s",
+    "text": "in 2026"
+   },
+   {
+    "t": "43s",
+    "text": "Comment \"LAUNCH\" / the link just"
+   },
+   {
+    "t": "44.8s",
+    "text": "Comment \"LAUNCH\" / it to you"
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "yes + direct-to-camera, energetic UGC creator style",
+  "audio": "voiceover",
+  "structure": [
+   {
+    "beat": "Hook: identity + income claim",
+    "t": "0-5.17s",
+    "text": "I'm 19 years old, I'm a full-time college student and I make around $90 an hour from the comfort of my home."
+   },
+   {
+    "beat": "Negation / pattern interrupt",
+    "t": "5.17-9.07s",
+    "text": "No, it's not Amazon FBA, it's not even drop shipping and I'm not trying to sell you a course."
+   },
+   {
+    "beat": "Introduce solution",
+    "t": "9.07-15.17s",
+    "text": "But you do need an iPhone and about an hour a day, so let me put you into the best and easier side hustle in 2026 called UGC. And if you do this right, you're going to get payouts just like this."
+   },
+   {
+    "beat": "Save CTA + app intro",
+    "t": "15.17-17.53s",
+    "text": "So make sure to save this video so it does not get lost in your timeline. First go to the app store and download this app called Knowledge Point."
+   },
+   {
+    "beat": "App interface / social proof",
+    "t": "17.53-20.27s",
+    "text": "Once you see that you're going to see dozens of brands that are dying to pay you to make 20 to 40 second videos for them."
+   },
+   {
+    "beat": "Step 1: tools",
+    "t": "20.27-23.5s",
+    "text": "Make two to three of these deals head over to Claude and then type in this product."
+   },
+   {
+    "beat": "Step 2: generate scripts",
+    "t": "23.5-27.3s",
+    "text": "Claude is going to generate you vial scripts that you can then use and submit to these deals."
+   },
+   {
+    "beat": "Outcome / payout",
+    "t": "27.3-30.53s",
+    "text": "Once you submit these videos and see how they do, you're going to get paid out hundreds to thousands of dollars at a time. There is no reason you shouldn't be making five figures in 2026 when this app exists."
+   },
+   {
+    "beat": "CTA setup",
+    "t": "30.53-38.47s",
+    "text": "So if you want the link, just comment the word \"launch\" and I'll send it to you."
+   },
+   {
+    "beat": "On-screen CTA reinforcement",
+    "t": "38.47-42.43s",
+    "text": "Comment \"LAUNCH\""
+   },
+   {
+    "beat": "Outro",
+    "t": "42.43-45.03s",
+    "text": "Final link delivery framing"
+   }
+  ],
+  "retention_devices": [
+   "Persistent green on-screen text hook ('$90/hour EASY METHOD') visible during the first 13 seconds for silent-view reinforcement",
+   "Rapid scene cuts every ~2-3 seconds matching speech cadence",
+   "Specific numeric proof ($90/hour, age 19, $14,720.34 payout screenshot)",
+   "Anti-course positioning ('not trying to sell you a course') to build trust and lower resistance",
+   "Curiosity gap: excludes common side hustles (FBA, dropshipping) before revealing UGC",
+   "Direct address to camera with UGC-native aesthetic",
+   "Mid-video save-video CTA to boost algorithmic retention signals",
+   "Low-friction comment-keyword CTA at the end driving high comment volume"
+  ],
+  "cta": {
+   "wording": "comment the word \"launch\"",
+   "second": 42,
+   "type": "comment keyword"
+  },
+  "why_it_worked": [
+   "Specific, credible income claim ($90/hr as a 19-year-old student) creates immediate aspiration without sounding like a get-rich-quick scheme",
+   "Anti-course framing builds trust by differentiating from typical guru funnels",
+   "Simple 3-step mechanism (app \u2192 Claude \u2192 submit) makes the side hustle feel replicable and low-effort",
+   "Visual proof via app interface and payout screenshot validates the income claim",
+   "Persistent high-contrast captions reinforce the hook during sound-off scrolling",
+   "Fast cuts prevent scroll-away by matching the viewer's short attention span",
+   "Comment-keyword CTA drives engagement that boosts Instagram reach",
+   "Relatable creator persona (student, home-based) makes the result feel attainable"
+  ],
+  "lessons": [
+   "Open with a bold, specific claim: 'Stylists adding 5+ booked clients weekly from a simple one-page website'",
+   "Use faceless B-roll of salon chairs, stylist hands, or website mockups with fast cuts every 2-3 seconds",
+   "Overlay high-contrast green/yellow captions stating the core offer throughout the hook for sound-off viewers",
+   "Preempt objections upfront: 'Not another expensive marketing agency or months of SEO'",
+   "Show screen recordings of the website builder or before/after booking calendars as social proof",
+   "Position the website as the 'easy method' requiring under an hour a week to maintain",
+   "End with a comment-keyword CTA (e.g., comment 'SITE' for the link) to drive engagement and algorithmic boost",
+   "Mention concrete numbers: setup time, monthly cost, and average client lifetime value for stylists"
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 3,
+   "note": "IG reel holds '$90/hour' in the hook overlay for 0\u201313s and speaks it immediately; numeric money value in hook text is validated at 568k views."
+  },
+  {
+   "op": "support",
+   "row": 5,
+   "note": "IG reel uses 'Comment LAUNCH' as spoken and on-screen end text at ~42\u201345s; confirms the comment-keyword CTA pattern, though caption placement is not shown."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "Keep the hook promise as persistent high-contrast on-screen text for the first 10\u201313s (e.g., 'A $300 site that books 5+ clients/month'), not just a spoken line or one-second title card.",
+   "platform": "IG"
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "At ~5\u20139s, name and dismiss the obvious objection in one line ('Not another agency, not a course, no monthly retainer') before showing the build.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,192 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/Df1X5mmR5lr/",
+ "shortcode": "Df1X5mmR5lr",
+ "creator": "@learn.kkcreate",
+ "posted": "2026-11-17",
+ "views": 837717,
+ "likes": 23307,
+ "comments": 95,
+ "shares": 12548,
+ "duration_s": 41.9,
+ "caption": "How to create the mountain text reveal effect?\nWatch the reel to find out.\n\nJoin my Storytelling 101 Live Workshop on 22 November at 12 PM.\n\nLink is in bio, Register now.\n\nScripted by: @varunparwatiya\nEdited by: @just.a.creatorr\nShortform Producer: @pranshukepravachan",
+ "audio": "Original audio",
+ "query": "text on screen storytelling",
+ "lane": "B",
+ "studied_at": "2026-12-08T02:50:25",
+ "cut_count": 10,
+ "avg_shot_s": 3.81,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "It's a million dollars, right?"
+  },
+  {
+   "t": "00:03",
+   "text": "The first one is free, so you can see the video."
+  },
+  {
+   "t": "00:08",
+   "text": "It's the edits app below, for video go to 'plicate' curve or 'overlay' option, say it's 'superlayer'."
+  },
+  {
+   "t": "00:14",
+   "text": "Click 'cutout' and select 'manvilly'."
+  },
+  {
+   "t": "00:16",
+   "text": "Asman go to 'chorkarabaki saara' and select 'calu'."
+  },
+  {
+   "t": "00:19",
+   "text": "Text 'adkerke' or 'uska' size or 'fawn select' curve or 'last way' text 'ho uper' 'adker' curve."
+  },
+  {
+   "t": "00:24",
+   "text": "A bit key frame 'adkerna', starting with text 'ko nichurakna', 'maha pebe' a key frame 'lagalena', text 'valile' curve, 'beach milaya'."
+  },
+  {
+   "t": "00:30",
+   "text": "Give music 'adkeru' or 'afka effect' ready."
+  },
+  {
+   "t": "00:36",
+   "text": "Appi join 'keru' mari ani vali workshop on story telling."
+  },
+  {
+   "t": "00:40",
+   "text": "Link is in the bio."
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "Seen: Creator in a pink kurta sits indoors with plants behind her, gesturing energetically. Text overlay reads 'This effect got 21 million views!' Said: 'It's a million dollars, right?' followed by 'The first one is free, so you can see the video.'",
+  "hook_type": "question",
+  "on_screen_text": [
+   {
+    "timestamp": "0.0-1.4s",
+    "text": "This effect got 21 million views!"
+   },
+   {
+    "timestamp": "5.0-6.4s",
+    "text": "CHANDRASHILA"
+   },
+   {
+    "timestamp": "13.0s",
+    "text": "First, record a video while"
+   },
+   {
+    "timestamp": "21.0-27.0s",
+    "text": "MUNNAR"
+   },
+   {
+    "timestamp": "32.0-33.0s",
+    "text": "And your effect is ready!"
+   },
+   {
+    "timestamp": "36.0-38.0s",
+    "text": "Join our upcoming workshop"
+   },
+   {
+    "timestamp": "39.0-41.6s",
+    "text": "Storytelling 101 Live Workshop"
+   },
+   {
+    "timestamp": "39.0-41.6s",
+    "text": "Link is in the bio!"
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "yes + energetic instructional Hinglish (Hindi-English mix), direct-to-camera tutorial style",
+  "audio": "voiceover",
+  "structure": [
+   {
+    "beat": "Hook",
+    "timestamp": "0.0-1.4s",
+    "description": "Creator asks a question with bold claim text overlay 'This effect got 21 million views!'"
+   },
+   {
+    "beat": "Visual proof",
+    "timestamp": "1.4-6.47s",
+    "description": "Mountain landscape B-roll and the finished 'CHANDRASHILA' text reveal effect"
+   },
+   {
+    "beat": "Tutorial setup",
+    "timestamp": "6.47-8.33s",
+    "description": "Creator returns to camera and introduces the editing steps"
+   },
+   {
+    "beat": "Step-by-step tutorial",
+    "timestamp": "8.33-32.17s",
+    "description": "Screen recording of editing app: cutout, duplicate, text overlay, keyframing, music"
+   },
+   {
+    "beat": "Result reveal",
+    "timestamp": "32.17-33.87s",
+    "description": "Creator says 'And your effect is ready!' with the finished effect behind her"
+   },
+   {
+    "beat": "Workshop CTA",
+    "timestamp": "33.87-38.43s",
+    "description": "Promotes Storytelling 101 Live Workshop"
+   },
+   {
+    "beat": "Link CTA",
+    "timestamp": "38.43-41.77s",
+    "description": "End card: 'Storytelling 101 Live Workshop' and 'Link is in the bio!'"
+   }
+  ],
+  "retention_devices": [
+   "Pattern interruption with scene cuts every 1-2 seconds",
+   "Bold claim + large number hook ('21 million views')",
+   "Immediate visual payoff of the taught effect",
+   "Native screen recording for high utility/tutorial value",
+   "Fast-paced editing matching audio beats",
+   "Curiosity gap ('Watch the reel to find out')",
+   "Direct address and energetic creator presence",
+   "Clear before/after transformation"
+  ],
+  "cta": {
+   "wording": "Link is in the bio. Join my Storytelling 101 Live Workshop on 22 November at 12 PM.",
+   "second": 39.0,
+   "type": "link in bio"
+  },
+  "why_it_worked": "The hook combines a spoken question with a specific, large-number credibility claim ('21 million views') displayed as text. It immediately shows the finished visual effect (mountain text reveal) to prove value. The tutorial uses native app screen recording, making steps feel replicable and high-utility. Fast cuts every 1-2 seconds prevent scroll-away. The creator's energetic direct-to-camera delivery builds trust. It ends with two clear CTAs (workshop + link in bio) while viewers are still engaged.",
+  "lessons": [
+   "Open with a specific number claim: 'This salon website generated 500+ bookings in 30 days'",
+   "Show the end result immediately (live booking page or client website) before teaching",
+   "Use screen recording of a website builder (e.g., Shopify, Wix, Squarespace) to demonstrate steps",
+   "Cut every 1-2 seconds to maintain retention on faceless reels",
+   "Use large, bold text overlays for key benefits ('Free website audit', 'Book clients online')",
+   "End with a single clear CTA in the final 5 seconds: 'Link in bio for free website template' or 'DM WEBSITE'",
+   "Add trending upbeat audio to match fast-paced cuts",
+   "Show before/after of a plain website vs. conversion-optimized site",
+   "Keep total duration under 45 seconds",
+   "Place CTA text on screen during the final beat"
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "In the first 1.5s, put one specific large-number credibility claim on screen ('500+ bookings from this site', '300 stylist sites built'); show the finished stylist site by ~1.5-2s.",
+   "platform": "IG"
+  },
+  {
+   "op": "support",
+   "row": 6,
+   "note": "837k-view IG tutorial cuts every 1-2s through the 8-32s build, then slows for the 32s reveal; supports fast beat-matched cuts during the build."
+  },
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "837k-view IG reel opens on a talking creator with claim text and only shows the finished effect at ~1.4s, not in the first second; a 1-1.5s claim/talking beat before the result can work."
+  },
+  {
+   "op": "contradict",
+   "row": 5,
+   "note": "837k-view IG tutorial ends with 'Link is in the bio' plus a dated workshop CTA, with no comment keyword; link-in-bio can be the sole CTA."
+  }
+ ],
+ "status": "ok"
+}

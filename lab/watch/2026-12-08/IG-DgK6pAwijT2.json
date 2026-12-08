@@ -1,0 +1,127 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgK6pAwijT2/",
+ "shortcode": "DgK6pAwijT2",
+ "creator": "@andrew.plerdy",
+ "posted": "2026-11-25",
+ "views": 408196,
+ "likes": 2343,
+ "comments": 31,
+ "shares": 1124,
+ "duration_s": 15.7,
+ "caption": "No No No. Store owners, copy this. When you scroll, the button on the banner stays fixed. So the customer always sees it. I've seen a lot of sites in Plerdy. This is great UX for an online store.\t#ecommercetips #storeowner #ecommercebusiness #ecommerce",
+ "audio": "Original audio",
+ "query": "small business website mistakes",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:40:57",
+ "cut_count": 0,
+ "avg_shot_s": 15.7,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "No, no, no. Store owners. Copy this. When you scroll the button on the banner, stay fixed."
+  },
+  {
+   "t": "00:07",
+   "text": "So the customers always see. I've seen a lot of sites in Plernie. This is great UX for an online store."
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "Screen recording of the Gucci website with an eye-tracking heatmap overlay; the speaker opens with 'No, no, no.' On-screen text reads 'Gucci hired a stupid designer?' followed by 'No No No.' and 'Store owners, copy this.'",
+  "hook_type": "mistake/negative",
+  "on_screen_text": [
+   {
+    "t": "0-1.5s",
+    "text": "Gucci hired a stupid designer? / No No No."
+   },
+   {
+    "t": "2-5s",
+    "text": "Store owners, / copy this."
+   },
+   {
+    "t": "5-7s",
+    "text": "the button"
+   },
+   {
+    "t": "7-9s",
+    "text": "on the banner"
+   },
+   {
+    "t": "9-11s",
+    "text": "So the customer always"
+   },
+   {
+    "t": "11-15.6s",
+    "text": "This is great / store."
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "yes + energetic founder/reaction style",
+  "audio": "voiceover",
+  "structure": [
+   {
+    "t": "0-3s",
+    "beat": "Hook: Gucci site heatmap + 'No, no, no' + mistake callout"
+   },
+   {
+    "t": "3-7s",
+    "beat": "Setup: CEO reacts with arms up; 'Store owners, copy this.'"
+   },
+   {
+    "t": "7-11s",
+    "beat": "Demo: Banner button stays fixed while scrolling; 'on the banner / So the customer always'"
+   },
+   {
+    "t": "11-15.6s",
+    "beat": "Payoff: 'This is great UX for an online store.'"
+   }
+  ],
+  "retention_devices": [
+   "Pattern interrupt ('No, no, no')",
+   "Recognizable brand example (Gucci)",
+   "Heatmap visual proof of user attention",
+   "Alternating screen recording and talking head",
+   "Keyword-highlighted captions (yellow)",
+   "Fast cuts synced to speech rhythm",
+   "Single, copyable UX tactic"
+  ],
+  "cta": {
+   "wording": "Store owners, copy this.",
+   "second": "2-3",
+   "type": "none"
+  },
+  "why_it_worked": "Stops the scroll with immediate negation and a famous brand callout; shows the UX problem visually via heatmap instead of just describing it; delivers one concrete, copyable fix (fixed banner button); founder on camera builds authority; short, high-energy pacing matches IG Reels retention.",
+  "lessons": [
+   "Open with a stylist-specific mistake: 'Your Book Now button disappears when clients scroll.'",
+   "Use screen recordings of salon/suite websites; highlight the CTA button with boxes or heatmaps.",
+   "Teach one tactic only: sticky/fixed booking button for mobile.",
+   "Burn captions word-for-word with voiceover; emphasize key phrases in bold color.",
+   "End with a direct instruction: 'Copy this for your salon site.'",
+   "Keep under 15 seconds; cut quickly between homepage, scroll view, and fixed-button view."
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 4,
+   "note": "15.6s reel, four short beats, one UX fix total (button disappears -> stays fixed while scrolling). Supports sub-20s, single-change pacing; it is problem->fix rather than a full site rebuild."
+  },
+  {
+   "op": "contradict",
+   "row": 2,
+   "note": "Opens on a negative example (Gucci site with heatmap + 'No, no, no'), not the finished result. For a mistake/UX hook, problem-first can earn 408k views; result-first is not the only viable opener."
+  },
+  {
+   "op": "contradict",
+   "row": 5,
+   "note": "CTA is a mid-reel direct instruction at 2-5s ('Store owners, copy this.'), no comment keyword, type none. It still reached 408k views; 'Comment SITE' is not required for reach, though conversion is unproven."
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP-3 Mistake-first sticky CTA: 0-2s screen recording of a suite-stylist booking page with a red box/heatmap on the Book Now button, hook text 'Your Book Now button disappears when clients scroll'; 3-7s scroll to show it vanishing; 7-11s show the button staying fixed; end 'Copy this for your site.'",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

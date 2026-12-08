@@ -1,0 +1,108 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/DgLTpq3JCva/",
+ "shortcode": "DgLTpq3JCva",
+ "creator": "@jack.marketing",
+ "posted": "2026-11-25",
+ "views": 112433,
+ "likes": 2124,
+ "comments": 1990,
+ "shares": 3108,
+ "duration_s": 17.4,
+ "caption": "Ep. 4: here\u2019s how i\u2019d set up a Nail Salon instagram \ud83d\udc85 \n\nwant to see what YOUR page should look like? comment PAGE and I\u2019ll send you the free guide: the exact claude + searchtok prompt that analyses your page and builds yours \ud83d\udda4\n\nwhich business should I do next? \ud83d\udc47\n\n#jewelrybusiness #smallbusiness #instagramtips #socialmediamarketing #claudeai",
+ "audio": "DANCE... (Edit) - Slayyyter",
+ "query": "Instagram for hairstylists",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:26:06",
+ "cut_count": 4,
+ "avg_shot_s": 3.48,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "(upbeat music)"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A young man in a gray quarter-zip sits in front of a light-blue laptop, staring directly into the camera with a serious expression. White text overlay reads: \"if i handled your nail salon's instagram... ep. 05\". No spoken words\u2014only upbeat music plays.",
+  "hook_type": "direct callout",
+  "on_screen_text": [
+   {
+    "timestamp": "0.0-3.0",
+    "text": "if i handled your nail salon's instagram... ep. 05"
+   },
+   {
+    "timestamp": "11.0-13.0",
+    "text": "want to see what your page should look like? comment PAGE & I'll send you my free claude + searchtok guide"
+   },
+   {
+    "timestamp": "15.0-17.1",
+    "text": "how i actually made it: claude + searchtok"
+   }
+  ],
+  "face_on_camera": "yes",
+  "voiceover": "no",
+  "audio": "music",
+  "structure": [
+   {
+    "beat": "0.0\u20133.4s",
+    "description": "Creator at laptop with direct-callout hook text overlay"
+   },
+   {
+    "beat": "3.4\u201311.47s",
+    "description": "Screen recording of Instagram profile @clovenails.scottsdale growing from 0 posts/0 followers to 9 posts/11.2K followers"
+   },
+   {
+    "beat": "11.47\u201312.37s",
+    "description": "CTA card overlay asking viewers to comment PAGE for a free guide"
+   },
+   {
+    "beat": "12.37\u201314.17s",
+    "description": "Continued profile growth showcase and grid layout reveal"
+   },
+   {
+    "beat": "14.17\u201317.27s",
+    "description": "'how i actually made it: claude + searchtok' with SearchTok analytics proof showing 17.8M\u201320.8M view videos"
+   }
+  ],
+  "retention_devices": [
+   "Hyper-specific niche callout in first second ('nail salon')",
+   "Fast scene cuts at 3.4s, 11.47s, 12.37s, 14.17s",
+   "Tangible before/after transformation (0 to 11.2K followers shown visually)",
+   "Face-on-camera trust building",
+   "Trending audio ('DANCE... (Edit) - Slayyyter')",
+   "Curiosity gap ('how i actually made it')",
+   "Visual proof: real profile screenshots + SearchTok view counts"
+  ],
+  "cta": {
+   "wording": "want to see what your page should look like? comment PAGE & I'll send you my free claude + searchtok guide",
+   "second": "11\u201312",
+   "type": "comment keyword"
+  },
+  "why_it_worked": "The hook names a specific niche (nail salons) so the right viewers stop scrolling. It shows tangible proof\u2014an Instagram growing from zero to 11.2K followers\u2014which makes the result feel achievable. The CTA is low friction (comment one word: PAGE) and offers a free high-value lead magnet. Fast cuts every ~3 seconds prevent scroll-away, trending audio boosts reach, and the creator's face builds parasocial trust even though the core offer is a done-for-you setup.",
+  "lessons": "Open with a direct niche callout: 'if i handled your suite hair stylist instagram...' Show a screen-recorded before/after of a stylist's website or Instagram going from empty to booked out. Use a comment-keyword CTA (e.g., 'comment STYLIST') to trigger the algorithm and capture leads. Keep the reel under 18 seconds with cuts every 2.5\u20133.5 seconds. End with 'how i actually made it' plus tool/software proof for credibility. Use trending audio low under any voiceover. Even for a faceless service, show your face or hands-on-mouse briefly to build trust."
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 3,
+   "note": "The 112k IG reel puts a specific niche in the first-frame hook text: \"if i handled your nail salon's instagram... ep. 05\". The niche callout does the targeting before any result is shown."
+  },
+  {
+   "op": "support",
+   "row": 4,
+   "note": "It shows a concrete before/after (0 posts/0 followers to 9 posts/11.2K followers) in a 17.3s reel, so the transformation stays under 20s."
+  },
+  {
+   "op": "contradict",
+   "row": 6,
+   "note": "This 112k IG reel cuts at about 3.4s, 11.5s, 12.4s, and 14.2s (roughly every 3s), not every 1s; successful pacing here is closer to 2.5\u20133.5s per beat, with slower holds on proof and CTA."
+  },
+  {
+   "op": "add_experiment",
+   "rule": "EXP-3 Niche-callout proof reel: faceless IG reel opens on text \"if I handled your suite hair stylist's website...\" over a screen recording of an empty sample site; cut to the finished site by ~3s; use 3 proof beats (photos, prices, Book button); CTA \"Comment SITE\" around 11s; end on \"how I made it: Claude\" with a tool/proof screen.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}

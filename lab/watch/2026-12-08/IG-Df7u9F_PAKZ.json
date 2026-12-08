@@ -1,0 +1,104 @@
+{
+ "platform": "IG",
+ "url": "https://www.instagram.com/reel/Df7u9F_PAKZ/",
+ "shortcode": "Df7u9F_PAKZ",
+ "creator": "@thebigboybakery",
+ "posted": "2026-11-19",
+ "views": 150019,
+ "likes": 2110,
+ "comments": 50,
+ "shares": 1003,
+ "duration_s": 10.3,
+ "caption": "the new Big Boy Bakery website is officially LIVE!!\ngo have a nosey \ud83d\udc40\n\u2022\n @expoli.uk really bringing the vision to life \n\n#cookies #stuffedcookies #bakingbusiness #onlinelaunch #websitelaunch",
+ "audio": "Original audio",
+ "query": "small business website mistakes",
+ "lane": "A",
+ "studied_at": "2026-12-08T02:46:45",
+ "cut_count": 0,
+ "avg_shot_s": 10.3,
+ "transcript": [
+  {
+   "t": "00:00",
+   "text": "\u266c\u266c"
+  }
+ ],
+ "analyzed_by": "nemotron",
+ "analysis": {
+  "hook_0_3s": "A laptop on a cafe table displays the Big Boy Bakery website with the headline 'THE OVENS ARE OFF. FOR NOW. Four cookies in every box.' and a live countdown timer. Hands with rings type and scroll on the keyboard. Overlay text reads: 'nobody in this cafe knows that I've just launched my cookie business online...' Only music plays (\u266b\u266b).",
+  "hook_type": "curiosity gap",
+  "on_screen_text": [
+   {
+    "t": "0.0-3.0s",
+    "text": "nobody in this cafe knows that I've just launched my cookie business online..."
+   }
+  ],
+  "face_on_camera": "no",
+  "voiceover": "no \u2014 music only",
+  "audio": "music",
+  "structure": [
+   {
+    "t": "0.0-3.0s",
+    "beat": "Laptop hero section with countdown timer and secret-launch overlay text"
+   },
+   {
+    "t": "3.0-5.0s",
+    "beat": "Scroll reveals 'HOW THE DROP WORKS' section on desktop"
+   },
+   {
+    "t": "5.0-7.0s",
+    "beat": "Process icons/features animate into view as cursor moves"
+   },
+   {
+    "t": "7.0-10.2s",
+    "beat": "Close-up mobile view of same site, countdown ticking to 03:00:21:02"
+   }
+  ],
+  "retention_devices": [
+   "Live countdown timer creates urgency and constant movement",
+   "Scroll/reveal motion keeps eyes locked on the screen",
+   "Overlay text creates intrigue (secret business launch in a public cafe)",
+   "Screen-record POV is satisfying and fully faceless-friendly",
+   "Short 10s runtime encourages loops and re-watches",
+   "Hands-only focus keeps attention on the website/product, not a person"
+  ],
+  "cta": {
+   "wording": "go have a nosey",
+   "second": "caption (post-level)",
+   "type": "link in bio"
+  },
+  "why_it_worked": "The reel turns a simple website launch into a secret ('nobody knows'), triggering curiosity and stopping the scroll. The live countdown adds motion and urgency without any spoken words. Scrolling a clean, appetizing site proves the web design service visually rather than just describing it. Tagging @expoli.uk borrows credibility and expands reach. The high share count (1,003) suggests viewers saved/sent it as a 'how I launched online' inspiration piece.",
+  "lessons": [
+   "Screen-record the actual website on desktop and mobile; don't just talk about websites",
+   "Use a curiosity-gap overlay like 'nobody in this salon knows...' to stop the scroll for faceless service reels",
+   "Add a countdown or limited-time drop element for urgency and visual motion",
+   "Keep it faceless: hands-only typing/scrolling works perfectly for selling websites to suite hair stylists",
+   "Tag the developer/agency for social proof and cross-promotion reach",
+   "Lead with a specific result (online business launch) rather than generic 'we build websites'",
+   "Keep under 12 seconds with fast, smooth scrolls for strong loop retention"
+  ]
+ },
+ "recipe_ops": [
+  {
+   "op": "support",
+   "row": 2,
+   "note": "Opens on the finished Big Boy Bakery site already visible and moving on a laptop, with hands typing/scrolling and the countdown running; the explanatory overlay comes after, with no title card. Direct support."
+  },
+  {
+   "op": "contradict",
+   "row": 5,
+   "note": "CTA was 'go have a nosey' in the caption with link-in-bio; no comment keyword and no end-text CTA. It still did 150k views/1k shares, so a comment keyword is not mandatory for reach, though customer conversion is not shown."
+  },
+  {
+   "op": "contradict",
+   "row": 7,
+   "note": "Faceless, music-only screen-record demo of a website held 150k views with no voiceover. Music-only is not limited to transformations; it can carry a website tutorial/demo."
+  },
+  {
+   "op": "add_rule",
+   "section": "Hook",
+   "rule": "For faceless site-selling reels, use a first-3s curiosity-gap overlay over a live screen recording ('nobody in this salon knows I've just launched her booking site...') and keep a countdown or limited-booking timer on screen for motion and urgency.",
+   "platform": "IG"
+  }
+ ],
+ "status": "ok"
+}
