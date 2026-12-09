@@ -337,7 +337,7 @@ def s_phone(im, t, dur, sc, theme, ev):
     pw, ph_ = int(phone.width * scale), int(phone.height * scale)
     phone = phone.resize((pw, ph_), Image.BILINEAR)
     x = CX - pw // 2
-    y = (top_y + 4 - 50 if head else 250) + int((1 - k) * 80)
+    y = (top_y + 4 - 25 if head else 250) + int((1 - k) * 80)
     im.alpha_composite(phone, (x, y))
     if sc.get("label", True):
         d = ImageDraw.Draw(im, "RGBA")

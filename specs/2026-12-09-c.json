@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-09-c",
+ "theme": "violet",
+ "seed": 97,
+ "pillar": "offer",
+ "hook_formula": "Price-tag screen tour",
+ "slot": "20:43",
+ "experiment": "EXP-2",
+ "scenes": [
+  {
+   "type": "phone",
+   "dur": 2.6,
+   "headline": "Suite stylists: your $300 website, shown in 3 screens",
+   "accent": [
+    "$300",
+    "3"
+   ],
+   "screens": [
+    "prices",
+    "gallery"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 2.5,
+   "screens": [
+    "prices"
+   ],
+   "caption": "1/3  Every price, listed"
+  },
+  {
+   "type": "phone",
+   "dur": 2.5,
+   "screens": [
+    "gallery"
+   ],
+   "caption": "2/3  Your best work, up front"
+  },
+  {
+   "type": "phone",
+   "dur": 2.7,
+   "screens": [
+    "steps"
+   ],
+   "tap": [
+    0.38,
+    0.95,
+    1.5
+   ],
+   "caption": "3/3  Deposit policy and a Book button"
+  },
+  {
+   "type": "versus",
+   "dur": 3.2,
+   "a": {
+    "title": "Before",
+    "items": [
+     "Prices typed out in DMs",
+     "Work buried in highlights"
+    ]
+   },
+   "b": {
+    "title": "After",
+    "items": [
+     "Every price on one page",
+     "Your work right there too"
+    ]
+   }
+  },
+  {
+   "type": "number",
+   "dur": 2.8,
+   "above": "Founding price, first 3 stylists",
+   "value": 300,
+   "prefix": "$",
+   "label": "one time, plus tax. Then $450.",
+   "static": true
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "big": [
+    "Want your",
+    "3 screens?"
+   ],
+   "sub": "Comment SITE and we'll mock up yours free. You see it before you pay anything.",
+   "button": "Comment SITE"
+  }
+ ],
+ "post": {
+  "caption": "Suite stylists: your $300 website, shown in 3 screens.\n\nIt's one page with every price listed, your best work up front, and your deposit policy right there next to a Book button.\n\nFounding price is $300 for the first 3 stylists, then $450. Optional care plan is $30/month. Plus tax.\n\nComment SITE and we'll mock up yours free. You see it before you pay anything.\n\n#suitestylist #salonsuite #boothrenter #miamihairstylist #hairstylistbusiness"
+ },
+ "example_dollars": [
+  220,
+  170,
+  85,
+  55,
+  65,
+  45,
+  40
+ ]
+}
