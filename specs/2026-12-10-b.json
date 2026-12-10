@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-10-b",
+ "theme": "light",
+ "seed": 113,
+ "pillar": "demo",
+ "hook_formula": "Holiday booking risk checklist",
+ "slot": "18:13",
+ "experiment": "EXP checklist (retry)",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "kicker": "Suite stylists:",
+   "lines": [
+    "5 things to show",
+    "before holiday",
+    "clients book you"
+   ],
+   "accent": [
+    "5",
+    "holiday"
+   ]
+  },
+  {
+   "type": "phone",
+   "dur": 1.9,
+   "screens": [
+    "prices"
+   ],
+   "caption": "1/5  Every price"
+  },
+  {
+   "type": "phone",
+   "dur": 1.9,
+   "screens": [
+    "gallery"
+   ],
+   "caption": "2/5  Your recent work"
+  },
+  {
+   "type": "phone",
+   "dur": 1.9,
+   "screens": [
+    "prices"
+   ],
+   "caption": "3/5  How long each service takes"
+  },
+  {
+   "type": "phone",
+   "dur": 1.9,
+   "screens": [
+    "steps"
+   ],
+   "caption": "4/5  Your deposit"
+  },
+  {
+   "type": "phone",
+   "dur": 2.1,
+   "screens": [
+    "steps"
+   ],
+   "caption": "5/5  Your cancel and late policy",
+   "tap": [
+    0.38,
+    0.95,
+    1.2
+   ]
+  },
+  {
+   "type": "versus",
+   "dur": 3.2,
+   "a": {
+    "title": "Before",
+    "items": [
+     "She DMs to ask your price",
+     "Then asks about the deposit"
+    ]
+   },
+   "b": {
+    "title": "After",
+    "items": [
+     "Prices on one page",
+     "Deposit and policies there too"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "big": [
+    "All 5 on",
+    "one page?"
+   ],
+   "sub": "Comment SITE and we'll mock up yours free. You see it before you pay anything.",
+   "button": "Comment SITE"
+  }
+ ],
+ "post": {
+  "caption": "Suite stylists: 5 things to show before holiday clients book you.\n\nEvery price, your recent work, how long each service takes, your deposit, and your cancel and late policy.\n\nWe put all 5 on one page with a Book button. Founding price is $300 for the first 3 stylists, then $450, plus tax.\n\nComment SITE and we'll mock up yours free. You see it before you pay anything.\n\n#suitestylist #salonsuite #boothrenter #lahairstylist #hairstylistbusiness"
+ },
+ "example_dollars": [
+  220,
+  170,
+  85,
+  55,
+  65,
+  45,
+  40
+ ]
+}
