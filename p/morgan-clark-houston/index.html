@@ -90,6 +90,39 @@ h2{font-size:clamp(34px,5vw,54px);line-height:1.05;margin-bottom:10px}
 .note .vibes{justify-content:flex-start;margin-top:14px}
 footer{font-size:13px;color:var(--mu);padding:0 24px 110px;text-align:center}
 .sticky{display:none}
+.ribbon .open-cz{font:inherit;font-weight:600;background:var(--ac);color:#fff;border:0;border-radius:99px;padding:5px 16px;cursor:pointer}
+.note-cta{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.big-cz{font:inherit;font-weight:600;background:var(--ac);color:#fff;border:0;border-radius:99px;padding:15px 28px;cursor:pointer}
+.send-v{color:var(--bg);font-weight:600}
+body.sq .book,body.sq .ghost,body.sq .big-cz,body.sq .ribbon .open-cz{border-radius:4px}
+body.sq .arch{border-radius:4px}body.sq .grid figure,body.sq .track img,body.sq .menu,body.sq .love blockquote,body.sq .note{border-radius:4px}
+body.sq .ab-ph{border-radius:4px}
+.cz{position:fixed;top:0;right:0;height:100%;width:340px;background:#fff;color:#222;font:15px/1.5 system-ui,sans-serif;z-index:20;box-shadow:-20px 0 50px rgba(0,0,0,.2);transform:translateX(105%);transition:transform .35s;display:flex;flex-direction:column}
+.cz.open{transform:none}
+.cz-h{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid #eee;font-size:16px}
+.cz-x{border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#555}
+.cz-b{overflow:auto;padding:4px 20px 30px}
+.cz h4{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#888;margin:18px 0 8px}
+.cz .vibes{justify-content:flex-start}.cz .vibes button{color:#333;border-color:#ccc;opacity:1}
+.cz .vibes button.on{color:#fff}
+.sw{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sw button{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #ccc;cursor:pointer}
+.sw button.on{box-shadow:0 0 0 2px #222}
+.pick{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer}.pick input{width:34px;height:30px;border:0;background:none;padding:0}
+.fonts{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.fonts button,.seg button,.edit-t,.cz-reset{font:inherit;border:1px solid #ddd;background:#fafafa;border-radius:8px;padding:8px;cursor:pointer;color:#222}
+.fonts button{font-size:18px}
+.fonts button.on,.seg button.on,.edit-t.on{border-color:#222;background:#222;color:#fff}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.hint{font-size:13px;color:#777;margin-top:6px}
+.secs label{display:flex;gap:8px;align-items:center;padding:4px 0;cursor:pointer}
+.cz-send{display:block;text-align:center;background:#222;color:#fff;text-decoration:none;border-radius:99px;padding:13px;margin:24px 0 10px;font-weight:600}
+.cz-reset{width:100%}
+body.editing [data-edit]{outline:2px dashed var(--ac);outline-offset:6px;border-radius:4px;cursor:text}
+.grid img,.track img{cursor:pointer}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 18px;border-radius:99px;font:14px system-ui;z-index:30;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.show{opacity:1}
+@media(max-width:820px){.cz{top:auto;bottom:0;width:100%;height:78%;border-radius:18px 18px 0 0;transform:translateY(105%)}.cz.open{transform:none}}
 @media(max-width:820px){
  .hero{grid-template-columns:1fr;padding:36px 0 40px;gap:28px}.arch{max-width:340px;width:100%;margin:0 auto;order:-1;aspect-ratio:1}
  .grid{grid-template-columns:1fr 1fr}.grid figure:nth-child(n+8){display:none}.grid figure:nth-child(1){grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
@@ -101,26 +134,26 @@ footer{font-size:13px;color:var(--mu);padding:0 24px 110px;text-align:center}
 }
 </style></head>
 <body class="v-sharp">
-<div class="ribbon"><span>A private preview made for <b>Morgan</b>. Try a different vibe:</span><div class="vibes"><button data-v="luxe">Luxe</button><button data-v="bold">Bold</button><button data-v="earthy">Earthy</button><button data-v="sharp" class="on">Sharp</button><button data-v="soft">Soft</button></div></div>
+<div class="ribbon"><span>A private preview made for <b>Morgan</b>. Make it yours:</span><button class="open-cz">Customize</button></div>
 <div class="wrap">
  <header class="hero">
   <div>
-   <div class="eyebrow">Hair stylist in Houston</div>
-   <h1 class="d"><span>Morgan</span><span class="l2">Clark</span></h1>
-   <p class="tag">Trained with Bumble &amp; Bumble, Kevin Murphy, Wella, R&amp;Co, and Goldwell</p>
+   <div class="eyebrow" data-edit="eyebrow">Hair stylist in Houston</div>
+   <h1 class="d" data-edit="name"><span>Morgan</span><span class="l2">Clark</span></h1>
+   <p class="tag" data-edit="tagline">Trained with Bumble &amp; Bumble, Kevin Murphy, Wella, R&amp;Co, and Goldwell</p>
    <p class="where">Salon Lofts Alabama Shepherd, Loft 33, Houston</p>
-   <div class="cta"><a class="book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">Book with Morgan</a></div>
+   <div class="cta"><a class="book main-book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">Book with Morgan</a></div>
   </div>
   <div class="arch"><img src="https://s3.amazonaws.com/images.salonlofts.com/system/images/7077/large/982521000017293.jpg?1791598224" alt="Morgan Clark"></div>
  </header>
 </div>
 
-<section class="work"><div class="wrap"><h2>The work</h2><p class="sub">Your best photos go here. Send me a few and this wall fills up.</p><div class="grid ph"><figure></figure><figure></figure><figure></figure><figure></figure><figure></figure></div></div></section>
-<section class="about wrap"><div><img class="ab-ph" src="https://s3.amazonaws.com/images.salonlofts.com/system/images/7077/large/982521000017293.jpg?1791598224" alt="Morgan Clark"><h2>Meet Morgan</h2></div><div class="ab-r"><p class="big">While my background is in advertising, as a UT graduate, I&#x27;ve always had a passion for all things artistic, creative, and beautiful - especially hair! In 2009, I decided to turn my hobby into a career and pursued an education at Paul Mitchell and have since trained with Bumble &amp; Bumble, Kevin Murphy, Wella, R&amp;Co, &amp; Goldwell. I&#x27;m detail oriented and pride myself on taking my time to create not only a beautiful style but also one that fits your lifestyle and maintenance level. I offer a variety of color services from traditional foiling to current trends like balayage, bleach outs and fashion colors, but also specialize in Brazilian Blowout keratin treatments, men&#x27;s clipper cuts, tape in &amp; Halo Couture hair extensions, and event styling. When I&#x27;m not at work, I enjoy trying new restaurants with my boyfriend, swimming with friends, and catching up on Real Housewives with my bulldogs.</p></div></section>
-<section class="wrap"><div class="menu"><h2>Services</h2><div class="cols"><div class="grp"><h3>Haircuts &amp; Styles</h3><ul><li><span class="sv">Women&#x27;s Haircut</span><span class="dots"></span><span class="pr">$65 to $85</span></li><li><span class="sv">Men&#x27;s/Clipper Cut</span><span class="dots"></span><span class="pr">$35</span></li><li><span class="sv">Blow-Dry &amp; Style</span><span class="dots"></span><span class="pr">$45 to $65</span></li><li><span class="sv">Bang/Neck Trim</span><span class="dots"></span><span class="pr">Ask</span></li></ul></div><div class="grp"><h3>Coloring Services</h3><ul><li><span class="sv">Color Retouch &amp; Blow-dry</span><span class="dots"></span><span class="pr">$80 and up</span></li><li><span class="sv">Color Retouch &amp; Haircut</span><span class="dots"></span><span class="pr">$120 and up</span></li><li><span class="sv">Partial Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 and up</span></li><li><span class="sv">Full Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$190 and up</span></li><li><span class="sv">Partial Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$165 and up</span></li><li><span class="sv">Full Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$150 and up</span></li><li><span class="sv">Bleach Retouch, Tone &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 to $0</span></li></ul></div></div><a class="book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">See times and book</a></div></section>
+<section class="work" data-sec="work"><div class="wrap"><h2>The work</h2><p class="sub">Your best photos go here. Send me a few and this wall fills up.</p><div class="grid ph"><figure></figure><figure></figure><figure></figure><figure></figure><figure></figure></div></div></section>
+<section class="about wrap" data-sec="about"><div><img class="ab-ph" src="https://s3.amazonaws.com/images.salonlofts.com/system/images/7077/large/982521000017293.jpg?1791598224" alt="Morgan Clark"><h2>Meet Morgan</h2></div><div class="ab-r" data-edit="bio"><p class="big">While my background is in advertising, as a UT graduate, I&#x27;ve always had a passion for all things artistic, creative, and beautiful - especially hair! In 2009, I decided to turn my hobby into a career and pursued an education at Paul Mitchell and have since trained with Bumble &amp; Bumble, Kevin Murphy, Wella, R&amp;Co, &amp; Goldwell. I&#x27;m detail oriented and pride myself on taking my time to create not only a beautiful style but also one that fits your lifestyle and maintenance level. I offer a variety of color services from traditional foiling to current trends like balayage, bleach outs and fashion colors, but also specialize in Brazilian Blowout keratin treatments, men&#x27;s clipper cuts, tape in &amp; Halo Couture hair extensions, and event styling. When I&#x27;m not at work, I enjoy trying new restaurants with my boyfriend, swimming with friends, and catching up on Real Housewives with my bulldogs.</p></div></section>
+<section class="wrap" data-sec="services"><div class="menu"><h2>Services</h2><div class="cols"><div class="grp"><h3>Haircuts &amp; Styles</h3><ul><li><span class="sv">Women&#x27;s Haircut</span><span class="dots"></span><span class="pr">$65 to $85</span></li><li><span class="sv">Men&#x27;s/Clipper Cut</span><span class="dots"></span><span class="pr">$35</span></li><li><span class="sv">Blow-Dry &amp; Style</span><span class="dots"></span><span class="pr">$45 to $65</span></li><li><span class="sv">Bang/Neck Trim</span><span class="dots"></span><span class="pr">Ask</span></li></ul></div><div class="grp"><h3>Coloring Services</h3><ul><li><span class="sv">Color Retouch &amp; Blow-dry</span><span class="dots"></span><span class="pr">$80 and up</span></li><li><span class="sv">Color Retouch &amp; Haircut</span><span class="dots"></span><span class="pr">$120 and up</span></li><li><span class="sv">Partial Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 and up</span></li><li><span class="sv">Full Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$190 and up</span></li><li><span class="sv">Partial Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$165 and up</span></li><li><span class="sv">Full Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$150 and up</span></li><li><span class="sv">Bleach Retouch, Tone &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 to $0</span></li></ul></div></div><a class="book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">See times and book</a></div></section>
 
 
-<section class="wrap found">
+<section class="wrap found" data-sec="google">
  <div class="g">
   <div class="q">balayage near me</div>
   <div class="map"></div>
@@ -130,14 +163,71 @@ footer{font-size:13px;color:var(--mu);padding:0 24px 110px;text-align:center}
  </div>
  <div><h2>Found first</h2><p>Your site is only half of it. I set up your Google profile and get your reviews going, so when someone in Houston searches &ldquo;balayage near me,&rdquo; it's your name and your work they find.</p><p>One tap on Book and she's in your Salon Lofts calendar.</p></div>
 </section>
-<section class="wrap visit"><h2>Visit</h2><p class="big">Salon Lofts Alabama Shepherd, Loft 33, Houston</p><a class="book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">Book with Morgan</a></section>
-<section class="wrap"><div class="note"><div><h2>Morgan, this is yours.</h2><p>Built from your own profile: your photos, your services, your words. Tell me the one thing you'd change, a color, a photo, a line, and I'll make it fit you. You don't pay a cent until your site is live and you love it.</p><p>Just reply to my email. Ishaan, Shade &amp; Suite</p></div><div><p style="opacity:1">Which vibe is you?</p><div class="vibes"><button data-v="luxe">Luxe</button><button data-v="bold">Bold</button><button data-v="earthy">Earthy</button><button data-v="sharp" class="on">Sharp</button><button data-v="soft">Soft</button></div></div></div></section>
+<section class="wrap visit" data-sec="visit"><h2>Visit</h2><p class="big">Salon Lofts Alabama Shepherd, Loft 33, Houston</p><a class="book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">Book with Morgan</a></section>
+<section class="wrap"><div class="note"><div><h2>Morgan, this is yours.</h2><p>Built from your own profile: your photos, your services, your words. Tell me the one thing you'd change, a color, a photo, a line, and I'll make it fit you. You don't pay a cent until your site is live and you love it.</p><p>Just reply to my email. Ishaan, Shade &amp; Suite</p></div><div class="note-cta"><button class="open-cz big-cz">Customize my site</button><a class="send-v" href="#">Send Ishaan my version</a></div></div></section>
+<aside class="cz" id="cz" aria-label="Customize your site">
+ <div class="cz-h"><b>Make it yours, Morgan</b><button class="cz-x" aria-label="Close">&times;</button></div>
+ <div class="cz-b">
+  <h4>Look</h4><div class="vibes"><button data-v="luxe">Luxe</button><button data-v="bold">Bold</button><button data-v="earthy">Earthy</button><button data-v="sharp" class="on">Sharp</button><button data-v="soft">Soft</button></div>
+  <h4>Accent color</h4><div class="sw"><button data-a="#a8865a" style="background:#a8865a" aria-label="#a8865a"></button><button data-a="#b4572e" style="background:#b4572e" aria-label="#b4572e"></button><button data-a="#c2416b" style="background:#c2416b" aria-label="#c2416b"></button><button data-a="#ff5c7a" style="background:#ff5c7a" aria-label="#ff5c7a"></button><button data-a="#7d5ba6" style="background:#7d5ba6" aria-label="#7d5ba6"></button><button data-a="#2f6f73" style="background:#2f6f73" aria-label="#2f6f73"></button><button data-a="#6f7d4f" style="background:#6f7d4f" aria-label="#6f7d4f"></button><button data-a="#1f1f1f" style="background:#1f1f1f" aria-label="#1f1f1f"></button><label class="pick">Any color<input type="color" id="cz-color" value="#a8865a"></label></div>
+  <h4>Headline font</h4><div class="fonts"><button data-f="Cormorant Garamond" style="font-family:'Cormorant Garamond';font-style:normal;font-weight:500">Morgan</button><button data-f="Bricolage Grotesque" style="font-family:'Bricolage Grotesque';font-style:normal;font-weight:800">Morgan</button><button data-f="Fraunces" style="font-family:'Fraunces';font-style:italic;font-weight:600">Morgan</button><button data-f="Oswald" style="font-family:'Oswald';font-style:normal;font-weight:600">Morgan</button><button data-f="Playfair Display" style="font-family:'Playfair Display';font-style:italic;font-weight:600">Morgan</button></div>
+  <h4>Corners</h4><div class="seg"><button data-c="round" class="on">Rounded</button><button data-c="sq">Sharp</button></div>
+  <h4>Main photo</h4><p class="hint">Send me a few photos and I'll put your favorite here.</p>
+  <h4>Your words</h4><button class="edit-t">Edit text on the page</button><p class="hint">Tap your name, tagline or bio and type.</p>
+  <h4>Button says</h4><div class="seg btxt"><button data-b="Book with Morgan" class="on">Book with Morgan</button><button data-b="Book now">Book now</button><button data-b="Book your appointment">Book your appointment</button></div>
+  <h4>Sections</h4><div class="secs"><label><input type="checkbox" value="work" checked> My work</label><label><input type="checkbox" value="about" checked> About me</label><label><input type="checkbox" value="services" checked> Services</label><label><input type="checkbox" value="google" checked> Google preview</label><label><input type="checkbox" value="visit" checked> Visit</label></div>
+  <a class="send-v cz-send" href="#">Send Ishaan my version</a>
+  <button class="cz-reset">Start over</button>
+ </div>
+</aside>
 <footer>Private preview by Shade &amp; Suite. Photos, services and words come from Morgan's public profile. Booking goes to Morgan's own booking page.</footer>
 <a class="book sticky" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">Book with Morgan</a>
 <script>
-document.querySelectorAll('.vibes button').forEach(function(b){b.addEventListener('click',function(){
- document.body.className='v-'+b.dataset.v;
- document.querySelectorAll('.vibes button').forEach(function(x){x.classList.toggle('on',x.dataset.v===b.dataset.v)});
-});});
+(function(){
+var KEY='ss-preview-morgan-clark-houston',B=document.body,st={};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function toast(t){var el=document.querySelector('.toast');if(!el){el=document.createElement('div');el.className='toast';B.appendChild(el)}el.textContent=t;el.classList.add('show');clearTimeout(el._t);el._t=setTimeout(function(){el.classList.remove('show')},1600)}
+function mark(sel,attr,val){document.querySelectorAll(sel).forEach(function(x){x.classList.toggle('on',x.getAttribute(attr)===val)})}
+function apply(){
+ B.className='v-'+(st.vibe||'sharp')+(st.corners==='sq'?' sq':'')+(B.classList.contains('editing')?' editing':'');
+ if(st.accent)B.style.setProperty('--ac',st.accent);else B.style.removeProperty('--ac');
+ if(st.font)B.style.setProperty('--df',"'"+st.font+"'");else B.style.removeProperty('--df');
+ mark('.vibes button','data-v',st.vibe||'sharp');mark('.sw button','data-a',st.accent||'');mark('.fonts button','data-f',st.font||'');
+ mark('.seg button[data-c]','data-c',st.corners||'round');mark('.btxt button','data-b',st.btn||'Book with Morgan');
+ document.querySelectorAll('.main-book,.sticky').forEach(function(a){a.textContent=st.btn||'Book with Morgan'});
+ var h=st.hidden||[];document.querySelectorAll('[data-sec]').forEach(function(s){s.style.display=h.indexOf(s.dataset.sec)>-1?'none':''});
+ document.querySelectorAll('.secs input').forEach(function(c){c.checked=h.indexOf(c.value)<0});
+ if(st.hero){var hi=document.querySelector('.arch img');if(hi)hi.src=st.hero}
+ if(st.text)Object.keys(st.text).forEach(function(k){var el=document.querySelector('[data-edit="'+k+'"]');if(el)el.innerHTML=st.text[k]});
+}
+try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){st={}}
+apply();
+var cz=document.getElementById('cz');
+document.querySelectorAll('.open-cz').forEach(function(b){b.onclick=function(){cz.classList.add('open')}});
+document.querySelector('.cz-x').onclick=function(){cz.classList.remove('open')};
+document.querySelectorAll('.vibes button').forEach(function(b){b.onclick=function(){st.vibe=b.dataset.v;delete st.accent;delete st.font;apply();save()}});
+document.querySelectorAll('.sw button').forEach(function(b){b.onclick=function(){st.accent=b.dataset.a;apply();save()}});
+document.getElementById('cz-color').oninput=function(e){st.accent=e.target.value;apply();save()};
+document.querySelectorAll('.fonts button').forEach(function(b){b.onclick=function(){st.font=b.dataset.f;apply();save()}});
+document.querySelectorAll('.seg button[data-c]').forEach(function(b){b.onclick=function(){st.corners=b.dataset.c;apply();save()}});
+document.querySelectorAll('.btxt button').forEach(function(b){b.onclick=function(){st.btn=b.dataset.b;apply();save()}});
+document.querySelectorAll('.secs input').forEach(function(c){c.onchange=function(){var h=st.hidden||[];h=h.filter(function(x){return x!==c.value});if(!c.checked)h.push(c.value);st.hidden=h;apply();save()}});
+document.querySelectorAll('.grid img,.track img').forEach(function(im){im.onclick=function(){st.hero=im.src.replace('/medium/','/large/');apply();save();toast('Main photo updated');window.scrollTo({top:0,behavior:'smooth'})}});
+var et=document.querySelector('.edit-t');
+et.onclick=function(){var on=!B.classList.contains('editing');B.classList.toggle('editing',on);et.classList.toggle('on',on);et.textContent=on?'Done editing':'Edit text on the page';
+ document.querySelectorAll('[data-edit]').forEach(function(el){el.contentEditable=on});if(on){cz.classList.remove('open');toast('Tap any dashed text to change it')}};
+document.querySelectorAll('[data-edit]').forEach(function(el){el.addEventListener('input',function(){st.text=st.text||{};st.text[el.dataset.edit]=el.innerHTML;save()})});
+document.querySelector('.cz-reset').onclick=function(){st={};save();location.reload()};
+function summary(){
+ var L=['Hi Ishaan, here is my version of the preview:',''];
+ L.push('Look: '+(st.vibe||'sharp'));if(st.accent)L.push('Accent color: '+st.accent);if(st.font)L.push('Headline font: '+st.font);
+ if(st.corners==='sq')L.push('Corners: sharp');if(st.btn)L.push('Button: '+st.btn);if(st.hero)L.push('Main photo: '+st.hero);
+ if(st.hidden&&st.hidden.length)L.push('Hide: '+st.hidden.join(', '));
+ if(st.text)Object.keys(st.text).forEach(function(k){var d=document.createElement('div');d.innerHTML=st.text[k];L.push(k+': '+d.textContent.trim().slice(0,300))});
+ L.push('','Page: '+location.href.split('?')[0],'','Anything else I would change:','');return L.join(String.fromCharCode(10));
+}
+document.querySelectorAll('.send-v').forEach(function(a){a.onclick=function(e){e.preventDefault();
+ location.href='mailto:shadeandsuite@gmail.com?subject='+encodeURIComponent('My site: Morgan')+'&body='+encodeURIComponent(summary().slice(0,1800))}});
+})();
 </script>
 </body></html>
