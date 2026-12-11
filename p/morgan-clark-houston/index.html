@@ -54,7 +54,7 @@ h2{font-size:clamp(34px,5vw,54px);line-height:1.05;margin-bottom:10px}
 .ab-r p{margin-bottom:16px;max-width:62ch}
 .ab-r .big{font-family:var(--df),serif;font-style:var(--ds);font-size:clamp(22px,2.6vw,30px);line-height:1.35}
 .menu{background:var(--card);border-radius:22px;padding:48px}
-.menu .cols{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;margin-top:24px}
+.menu .cols{columns:2;column-gap:56px;margin-top:24px}.grp{break-inside:avoid}
 .grp h3{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);margin-bottom:8px}
 .grp ul{list-style:none;margin-bottom:22px}
 .grp li{display:flex;align-items:baseline;gap:10px;padding:10px 0}
@@ -94,7 +94,7 @@ footer{font-size:13px;color:var(--mu);padding:0 24px 110px;text-align:center}
  .hero{grid-template-columns:1fr;padding:36px 0 40px;gap:28px}.arch{max-width:340px;width:100%;margin:0 auto;order:-1;aspect-ratio:1}
  .grid{grid-template-columns:1fr 1fr}.grid figure:nth-child(n+8){display:none}.grid figure:nth-child(1){grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
  .about,.found,.note{grid-template-columns:1fr;gap:28px}.ab-ph{max-width:180px}
- .menu{padding:28px 22px}.menu .cols{grid-template-columns:1fr}
+ .menu{padding:28px 22px}.menu .cols{columns:1}
  .note{padding:32px 24px}.love blockquote{padding:28px}
  .sticky{display:block;position:fixed;left:14px;right:14px;bottom:14px;text-align:center;z-index:5}
  .ribbon{font-size:12px}
@@ -105,7 +105,7 @@ footer{font-size:13px;color:var(--mu);padding:0 24px 110px;text-align:center}
 <div class="wrap">
  <header class="hero">
   <div>
-   <div class="eyebrow">Balayage in Houston</div>
+   <div class="eyebrow">Hair stylist in Houston</div>
    <h1 class="d"><span>Morgan</span><span class="l2">Clark</span></h1>
    <p class="tag">Balayage, done beautifully</p>
    <p class="where">Salon Lofts Alabama Shepherd, Loft 33, Houston</p>
@@ -117,7 +117,7 @@ footer{font-size:13px;color:var(--mu);padding:0 24px 110px;text-align:center}
 
 <section class="work"><div class="wrap"><h2>The work</h2><p class="sub">Your best photos go here. Send me a few and this wall fills up.</p><div class="grid ph"><figure></figure><figure></figure><figure></figure><figure></figure><figure></figure></div></div></section>
 <section class="about wrap"><div><img class="ab-ph" src="https://s3.amazonaws.com/images.salonlofts.com/system/images/7077/large/982521000017293.jpg?1791598224" alt="Morgan Clark"><h2>Meet Morgan</h2></div><div class="ab-r"><p class="big">While my background is in advertising, as a UT graduate, I&#x27;ve always had a passion for all things artistic, creative, and beautiful - especially hair! In 2009, I decided to turn my hobby into a career and pursued an education at Paul Mitchell and have since trained with Bumble &amp; Bumble, Kevin Murphy, Wella, R&amp;Co, &amp; Goldwell. I&#x27;m detail oriented and pride myself on taking my time to create not only a beautiful style but also one that fits your lifestyle and maintenance level. I offer a variety of color services from traditional foiling to current trends like balayage, bleach outs and fashion colors, but also specialize in Brazilian Blowout keratin treatments, men&#x27;s clipper cuts, tape in &amp; Halo Couture hair extensions, and event styling. When I&#x27;m not at work, I enjoy trying new restaurants with my boyfriend, swimming with friends, and catching up on Real Housewives with my bulldogs.</p></div></section>
-<section class="wrap"><div class="menu"><h2>Services</h2><div class="cols"><div class="grp"><h3>Haircuts &amp; Styles</h3><ul><li><span class="sv">Women&#x27;s Haircut</span><span class="dots"></span><span class="pr">$65 to $85</span></li><li><span class="sv">Men&#x27;s/Clipper Cut</span><span class="dots"></span><span class="pr">$35</span></li><li><span class="sv">Blow-Dry &amp; Style</span><span class="dots"></span><span class="pr">$45 to $65</span></li><li><span class="sv">Bang/Neck Trim</span><span class="dots"></span><span class="pr">$0 to $15</span></li></ul></div><div class="grp"><h3>Coloring Services</h3><ul><li><span class="sv">Color Retouch &amp; Blow-dry</span><span class="dots"></span><span class="pr">$80 and up</span></li><li><span class="sv">Color Retouch &amp; Haircut</span><span class="dots"></span><span class="pr">$120 and up</span></li><li><span class="sv">Partial Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 and up</span></li><li><span class="sv">Full Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$190 and up</span></li><li><span class="sv">Partial Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$165 and up</span></li><li><span class="sv">Full Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$150 and up</span></li><li><span class="sv">Bleach Retouch, Tone &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 to $0</span></li></ul></div></div><a class="book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">See times and book</a></div></section>
+<section class="wrap"><div class="menu"><h2>Services</h2><div class="cols"><div class="grp"><h3>Haircuts &amp; Styles</h3><ul><li><span class="sv">Women&#x27;s Haircut</span><span class="dots"></span><span class="pr">$65 to $85</span></li><li><span class="sv">Men&#x27;s/Clipper Cut</span><span class="dots"></span><span class="pr">$35</span></li><li><span class="sv">Blow-Dry &amp; Style</span><span class="dots"></span><span class="pr">$45 to $65</span></li><li><span class="sv">Bang/Neck Trim</span><span class="dots"></span><span class="pr">Ask</span></li></ul></div><div class="grp"><h3>Coloring Services</h3><ul><li><span class="sv">Color Retouch &amp; Blow-dry</span><span class="dots"></span><span class="pr">$80 and up</span></li><li><span class="sv">Color Retouch &amp; Haircut</span><span class="dots"></span><span class="pr">$120 and up</span></li><li><span class="sv">Partial Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 and up</span></li><li><span class="sv">Full Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$190 and up</span></li><li><span class="sv">Partial Highlights &amp; Haircut</span><span class="dots"></span><span class="pr">$165 and up</span></li><li><span class="sv">Full Highlights &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$150 and up</span></li><li><span class="sv">Bleach Retouch, Tone &amp; Blow-Dry</span><span class="dots"></span><span class="pr">$125 to $0</span></li></ul></div></div><a class="book" href="https://salonlofts.com/morgan_clark/schedule" target="_blank" rel="noopener">See times and book</a></div></section>
 
 
 <section class="wrap found">
